@@ -9,3 +9,7 @@ https://github.com/dtt-github/construction-site-simulation
 
 Ícone do aperto de mão: Lucide, licença ISC, Copyright (c) 2026 Lucide Icons and Contributors.
 Tipos de letra Urbanist, Jost, Montserrat e Allura: SIL Open Font License 1.1 (pasta fonts).
+
+Autogrua do filme (js/autogrua.bin, js/autogrua.jpg)
+"Mobile Crane", mint.gg, CC0 1.0 (domínio público): https://mint.gg/free-3d-models/mobile-crane
+Alterações: separada em peças articuladas, lança telescópica e logótipo acrescentados.
