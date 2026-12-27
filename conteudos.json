@@ -3138,24 +3138,6 @@
 },
 {
 "pagina": "Início",
-"chave": "seguir-no-facebook",
-"pt": "Seguir no Facebook",
-"en": "Follow on Facebook"
-},
-{
-"pagina": "Início",
-"chave": "seguir-no-instagram",
-"pt": "Seguir no Instagram",
-"en": "Follow on Instagram"
-},
-{
-"pagina": "Início",
-"chave": "elite-no-instagram",
-"pt": "ELITE no Instagram",
-"en": "ELITE on Instagram"
-},
-{
-"pagina": "Início",
 "chave": "empreiteiros-gerais-em-obras-de-media-e",
 "pt": "Empreiteiros gerais em obras de média e grande dimensão",
 "en": "General contractors for medium and large projects"
@@ -3822,12 +3804,6 @@
 },
 {
 "pagina": "ELITE",
-"chave": "seguir-a-elite-no-instagram",
-"pt": "Seguir a ELITE no Instagram",
-"en": "Follow ELITE on Instagram"
-},
-{
-"pagina": "ELITE",
 "chave": "do-desenho-a-obra",
 "pt": "Do desenho à obra",
 "en": "From drawing to building"
@@ -4230,6 +4206,18 @@
 {
 "chave": "instagram_elite",
 "valor": "https://www.instagram.com/elitebrand.buildings/"
+},
+{
+"chave": "facebook_elite",
+"valor": ""
+},
+{
+"chave": "facebook_vilismob",
+"valor": ""
+},
+{
+"chave": "instagram_vilismob",
+"valor": ""
 },
 {
 "chave": "ano_novo",
