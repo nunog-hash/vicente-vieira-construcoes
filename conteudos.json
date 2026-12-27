@@ -4282,9 +4282,9 @@
 },
 {
 "pagina": "Legal",
-"chave": "gr-entrar-na-construcoes",
-"pt": "Entrar na Construções",
-"en": "Visit Construções"
+"chave": "gr-visitar",
+"pt": "Visitar",
+"en": "Visit"
 },
 {
 "pagina": "Legal",
@@ -4294,21 +4294,9 @@
 },
 {
 "pagina": "Legal",
-"chave": "gr-entrar-na-elite",
-"pt": "Entrar na ELITE",
-"en": "Visit ELITE"
-},
-{
-"pagina": "Legal",
 "chave": "gr-promocao-imobiliaria-compra-e-venda-arrendamento-e",
 "pt": "Promoção imobiliária, compra e venda, arrendamento e gestão de imóveis, estudos, projetos e fiscalização de obras.",
 "en": "Property development, sales, lettings and management, studies, design and site supervision."
-},
-{
-"pagina": "Legal",
-"chave": "gr-entrar-na-vilismob",
-"pt": "Entrar na Vilismob",
-"en": "Visit Vilismob"
 },
 {
 "pagina": "Legal",
