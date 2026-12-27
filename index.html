@@ -786,7 +786,7 @@ html:not(.mv) .ds7{height:auto;--o:1}
 @media(min-width:861px){.ds7 h2 .a{right:calc(100% - var(--p)*1% + 3.4vw)}.ds7 h2 .b7{left:calc(var(--p)*1% + 3.4vw)}}
 @media(max-width:860px){.bx7{inset:20svh 0 auto;height:min(39svh,88vw)}}
 .fi7{grid-template-columns:minmax(0,1fr)!important;justify-content:stretch!important;align-items:stretch!important}
-@media(min-width:861px){.df7 .fi7{grid-template-columns:repeat(4,minmax(0,auto))!important;justify-content:space-between!important}.gal3 .cp3{padding-top:22px!important;padding-bottom:22px!important;height:fit-content;margin-block:auto;background:radial-gradient(closest-side,#141413f2 55%,#14141300)}}
+@media(min-width:861px){.df7 .fi7{grid-template-columns:repeat(4,minmax(0,auto))!important;justify-content:space-between!important}.gal3 .cp3{padding-top:22px!important;padding-bottom:22px!important;height:fit-content;margin-block:auto}}
 .elx .wk{background:linear-gradient(90deg,#f0e4c4,#bd9f78);-webkit-background-clip:text;background-clip:text}.ix button b .ne{font-weight:300!important}
 @media(max-width:860px){#apt .ac2{display:grid;grid-template-columns:1fr 1fr;gap:6px}#apt .ac2 .b{min-height:44px;padding:0 10px;font-size:12px;width:100%;justify-content:center}#apt .ac2 .b svg{display:none}#apt h3{font-size:clamp(38px,12.5vw,60px)}.vx .ca1 .q span{display:none}}
 @media(max-width:860px){#apt .fi7 dd small{display:block;margin:0}#apt .fi7 dd{font-size:14px!important}}
@@ -889,6 +889,12 @@ html:not(.visto7) .top.ini:not(.ab)::before{opacity:0!important}html:not(.visto7
 /* depois de o vídeo começar, o símbolo e a mensagem do ecrã inicial não voltam a aparecer */
 #ini7.ja p,#ini7.ja .bz7{display:none!important}
 html:has(body[data-pag=casa]){background:#244ee2}
+/* galeria ELITE: a ficha encosta à imagem e alinha para o lado dela; sem sombras pretas */
+.it3{box-shadow:0 0 0 1px #dfd2b059}
+@media(min-width:861px){.gal3 .cp3.d,.gal3 .cp3.e{--jt:calc(31.5vw + min(26vw,50svh) + clamp(26px,2.4vw,52px));background:none;padding-left:0;padding-right:0;width:min(30vw,470px)}
+.gal3 .cp3.d{left:auto;right:var(--jt);align-items:flex-end;text-align:right;padding-right:calc(var(--x) + 3px)}.gal3 .cp3.d:before{left:auto;right:0}
+.gal3 .cp3.e{right:auto;left:var(--jt);align-items:flex-start;text-align:left;padding-left:calc(var(--x) + 3px)}.gal3 .cp3.e:before{left:0;right:auto}
+.gal3 .cp3.d .fi7{text-align:left}.gal3 .cp3.d .fi7 dd{text-align:right}.gal3 .cp3.d h3 .ne{margin-right:-.3em}}
 </style>
 <script>
 // Selo Vilismob: o retângulo abre, o V sai do retângulo, o M sai do V. No fim o vazio do V abre-se para o mar. t em segundos
@@ -1436,7 +1442,7 @@ const porta10=()=>{if(!mov)return;const h=$('psv').parentNode.offsetHeight||inne
  const t=r01(q,...(T3?[.72,1]:[1.12,1.5]))*(1-r01(q,F10-.02,F10+.35));$('pf').style.opacity=t;$('pf').style.visibility=t>.01?'visible':'hidden';$('pf').style.transform=`translateY(${(1-r01(q,...(T3?[.72,1]:[1.12,1.5])))*50}px)`;
  if($('pf')._n!==at){$('pf')._n=at;[...$('pl0').children].forEach((e,i)=>e.classList.toggle('on',i==at))}[...$('pl0').children].forEach((e,i)=>e.style.setProperty('--f',r01(n-i+.0,0,1)*(i<N10-1?1:0)+(i==N10-1&&n>=N10-1.02?1:0)))};
 const anda3=()=>{const w=innerWidth,h=innerHeight,tl=w<=860,D=1150,u3=r01(p3,-I3,0),pw=Math.max(0,p3),k=Math.floor(pw),f=suav(r01(pw-k,.16,.84)),P=k+f,rP=Math.round(P),mv0=G3[rP].t?.5:r01(Math.abs(P-rP),.03,.4);lx3+=(mx3-lx3)*.06;ly3+=(my3-ly3)*.06;
- const de=1-suav(r01(u3,.03,.66)),Y0=de*h*1.16;$('sa3').style.transform=$('la3').style.transform=`translateY(${Y0}px)`;$('m3').style.transform=`rotateY(${lx3*5}deg) rotateX(${-ly3*3}deg)`;$('ch3').style.backgroundPositionY=`${P*D}px`;
+ const de=1-suav(r01(u3,.03,.66)),Y0=de*h*1.16;$('sa3').style.transform=$('la3').style.transform=`translateY(${Y0}px)`;$('m3').style.transform=`rotateY(${lx3*5}deg) rotateX(${-ly3*3}deg)`;$('ch3').style.backgroundPositionY=`${P*D}px`;$('ch3').style.opacity=.16+.84*mv0;
  $('po3').childNodes.forEach((e,i)=>{const z=i+.62-(P%1),q=z*D;e.style.transform=`translate(-50%,-50%) translateZ(${-q}px)`;e.style.opacity=r01(z,-.35,.35)*(1-r01(z,2.6,4.4))*.75*(.12+.88*mv0)});
  G3.forEach((x,i)=>{const d=i-P,e=x.e,c=x.c,vis=d>-.95&&d<4.4;e.style.visibility=vis?'visible':'hidden';if(x.t){ // o I e a palavra: metade para cada lado, como EL | TE
    const fs=parseFloat(getComputedStyle(c.firstChild).fontSize),bh=fs*1.36,bw=bh*36/272,y=i?suav(r01(d,.2,.7)):0,v=suav(r01(-d,.06,.8)),vi=d<.72&&d>-.9&&(i>0||p3>-I3-.01),b=x.b;b.style.visibility=vi?'visible':'hidden';c.style.visibility=vi?'visible':'hidden';if(!vi)return;
@@ -1446,7 +1452,7 @@ const anda3=()=>{const w=innerWidth,h=innerHeight,tl=w<=860,D=1150,u3=r01(p3,-I3
    A.style.transform=`translateX(${-gp-af}px)`;B.style.transform=`translateX(${gp+af}px)`;A.firstChild.style.transform=`translateX(${(1-sa)*104}%)`;B.firstChild.style.transform=`translateX(${-(1-sa)*104}%)`;c.style.opacity=1-r01(v,.55,.95);c.lastChild.style.opacity=(i?1-r01(d,0,.1):r01(u3,.9,1))*(1-r01(v,0,.2));return}
   const o=1-r01(Math.abs(d),.12,.42);c.style.opacity=o;c.style.visibility=o>.01?'visible':'hidden';c.style.transform=`translateY(${d*90}px)`;if(!vis)return;
   const n=Math.min(1,Math.max(0,d)),v=Math.max(0,-d),X=x.s*w*(tl?.0+n*.62+v*1.1:.185+n*.33+v*.95),Z=d>0?-d*D:v*760,R=-x.s*(n*52+v*62),Y=tl?-h*.1*(1-n):0;
-  e.style.transform=`translate(-50%,-50%) translate3d(${X}px,${Y}px,${Z}px) rotateY(${R}deg)`;e.style.opacity=(1-r01(v,.4,.85))*(1-r01(d,3.3,4.3))*(1-r01(d,.35,.8)*(1-(.1+.9*mv0)));e.style.zIndex=99-Math.round(d*5);x.i.style.opacity=1-.24*Math.min(3,Math.max(0,d));x.i.style.transform='none'})};
+  e.style.transform=`translate(-50%,-50%) translate3d(${X}px,${Y}px,${Z}px) rotateY(${R}deg)`;e.style.opacity=(1-r01(v,.4,.85))*(1-r01(d,3.3,4.3))*(1-r01(d,.35,.8)*(1-(.05+.95*mv0)));e.style.zIndex=99-Math.round(d*5);x.i.style.opacity=1-.24*Math.min(3,Math.max(0,d));x.i.style.transform='none'})};
 const passo3=()=>{if(T3)return;const g3=$('galeria'),b=g3.getBoundingClientRect();if(V!='elite'||!mov||b.top>innerHeight||b.bottom<0){v3=0;passo3.t=0;return}g3.classList.toggle('fora',b.top>1);a3=r01(-b.top,0,b.height-innerHeight)*(G3.length-1+I3)-I3;{const t=performance.now(),dt=Math.min(.4,(t-(passo3.t||t))/1000);passo3.t=t;p3+=(a3-p3)*(1-Math.exp(-dt*8))};if(Math.abs(a3-p3)>6)p3=a3;anda3();requestAnimationFrame(passo3)};
 addEventListener('pointermove',e=>{if(e.pointerType=='mouse'){mx3=e.clientX/innerWidth*2-1;my3=e.clientY/innerHeight*2-1}},{passive:true});
  // telemóvel: uma fila de edifícios por grupo; passa-se com o dedo
