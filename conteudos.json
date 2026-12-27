@@ -3258,9 +3258,9 @@
 },
 {
 "pagina": "Início",
-"chave": "piso-a-piso",
-"pt": "Piso a piso",
-"en": "Floor by floor"
+"chave": "a-laje",
+"pt": "A laje",
+"en": "The slab"
 },
 {
 "pagina": "Início",
@@ -3276,9 +3276,9 @@
 },
 {
 "pagina": "Início",
-"chave": "o-remate",
-"pt": "O remate",
-"en": "The finish"
+"chave": "o-acabamento",
+"pt": "O acabamento",
+"en": "The finishing"
 },
 {
 "pagina": "Início",
@@ -3342,9 +3342,15 @@
 },
 {
 "pagina": "Início",
-"chave": "remate",
-"pt": "Remate",
-"en": "Finish"
+"chave": "laje",
+"pt": "Laje",
+"en": "Slab"
+},
+{
+"pagina": "Início",
+"chave": "acabamento",
+"pt": "Acabamento",
+"en": "Finishing"
 },
 {
 "pagina": "Início",
@@ -3705,6 +3711,12 @@
 "chave": "segunda-a-sexta-das-9-00-as",
 "pt": "Segunda a sexta, das 9:00 às 18:00",
 "en": "Monday to Friday, 9:00 to 18:00"
+},
+{
+"pagina": "Empresa",
+"chave": "contactos-7",
+"pt": "Contactos",
+"en": "Contacts"
 },
 {
 "pagina": "Empresa",
