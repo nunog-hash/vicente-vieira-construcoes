@@ -4013,8 +4013,8 @@
 {
 "pagina": "Empresa",
 "chave": "lidera-uma-equipa-de-cerca-de-160",
-"pt": "Lidera uma equipa de cerca de 160 trabalhadores, com 630 projetos concluídos.",
-"en": "He leads a team of around 160 people, with 630 projects completed."
+"pt": "Lidera uma equipa de cerca de 160 trabalhadores, com mais de 650 projetos concluídos.",
+"en": "He leads a team of around 160 people, with more than 650 projects completed."
 },
 {
 "pagina": "Empresa",
@@ -4702,7 +4702,7 @@
 "en": "year founded"
 },
 {
-"valor": "630",
+"valor": "+650",
 "pt": "projetos completos",
 "en": "projects completed"
 },
