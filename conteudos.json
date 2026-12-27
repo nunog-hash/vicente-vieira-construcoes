@@ -3760,6 +3760,24 @@
 },
 {
 "pagina": "Início",
+"chave": "inauguracao-titulo",
+"pt": "Inauguração",
+"en": "Opening"
+},
+{
+"pagina": "Início",
+"chave": "inauguracao-texto",
+"pt": "Vinte apartamentos no centro de Câmara de Lobos, com piscina na cobertura sobre a baía.",
+"en": "Twenty apartments in the centre of Câmara de Lobos, with a rooftop pool above the bay."
+},
+{
+"pagina": "Início",
+"chave": "ver-o-video",
+"pt": "Ver o vídeo",
+"en": "Watch the video"
+},
+{
+"pagina": "Início",
 "chave": "os-nossos-parceiros",
 "pt": "Os nossos parceiros",
 "en": "Our partners"
