@@ -3363,18 +3363,6 @@
 ],
 "textos": [
 {
-"pagina": "Menu, contacto e rodapé",
-"chave": "barra-grupo",
-"pt": "Grupo",
-"en": "Group"
-},
-{
-"pagina": "Menu, contacto e rodapé",
-"chave": "barra-obra",
-"pt": "Construções",
-"en": "Construction"
-},
-{
 "pagina": "Início",
 "chave": "saltar-intro",
 "pt": "Saltar intro",
@@ -4390,9 +4378,9 @@
 },
 {
 "pagina": "Legal",
-"chave": "gr-tudo-comecou-com-uma-casa",
-"pt": "Tudo começou<br><b>com uma casa</b>",
-"en": "It all began<br><b>with one house</b>"
+"chave": "gr-tudo-comecou-com-uma-obra",
+"pt": "Tudo começou<br><b>com uma obra</b>",
+"en": "It all began<br><b>with one building job</b>"
 },
 {
 "pagina": "Legal",
