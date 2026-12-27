@@ -1,0 +1,11 @@
+CRÉDITOS E LICENÇAS
+
+Escavadora do filme (js/maquinas.bin)
+"20 t class hydraulic excavator", Construction Site Simulation contributors, com as medidas do
+pacote OPERA ZX200 do Public Works Research Institute, Japão. Licença Apache 2.0:
+https://www.apache.org/licenses/LICENSE-2.0
+Alterações: menos polígonos, outras cores, luzes de aviso retiradas, animação própria.
+https://github.com/dtt-github/construction-site-simulation
+
+Ícone do aperto de mão: Lucide, licença ISC, Copyright (c) 2026 Lucide Icons and Contributors.
+Tipos de letra Urbanist, Jost, Montserrat e Allura: SIL Open Font License 1.1 (pasta fonts).
