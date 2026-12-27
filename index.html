@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Grupo Vicente Vieira</title>
+<link rel="preload" href="fonts/neira-200.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/neira-800.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="claude:search" content="Company website for a construction firm from Câmara de Lobos, Madeira. A scroll-driven 3D film with original music turns the white logo into a building above the bay. Visitors browse featured and past projects, areas of work and site news, with separate pages for the ELITE homes and the Vilismob developer.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Construtora de Câmara de Lobos, na Madeira, desde 1999. Obra própria e para terceiros: edifícios, moradias, hotéis e reabilitação.">
@@ -11,16 +12,10 @@
 /* Gilroy: usa o tipo de letra instalado no computador. Com os ficheiros da licença web, junte url(fonts/...) a cada linha (ver LEIA-ME). */
 @font-face{font-family:Urbanist;font-weight:100 900;font-display:swap;src:url(fonts/urbanist-latin-wght-normal.woff2) format("woff2")}
 @font-face{font-family:Waking;font-weight:400;font-display:swap;src:url(fonts/waking.woff2) format("woff2")}
-@font-face{font-family:Gilroy;font-weight:200 300;src:local("Gilroy-Light"),local("Gilroy Light")}
-@font-face{font-family:Gilroy;font-weight:400;src:local("Gilroy-Regular"),local("Gilroy Regular")}
-@font-face{font-family:Gilroy;font-weight:500;src:local("Gilroy-Medium"),local("Gilroy Medium")}
-@font-face{font-family:Gilroy;font-weight:600;src:local("Gilroy-SemiBold"),local("Gilroy-Semibold"),local("Gilroy SemiBold")}
-@font-face{font-family:Gilroy;font-weight:700;src:local("Gilroy-Bold"),local("Gilroy Bold")}
-@font-face{font-family:Gilroy;font-weight:800;src:local("Gilroy-ExtraBold"),local("Gilroy-Extrabold"),local("Gilroy ExtraBold")}
 :root{color-scheme:light;--azul:#244ee2;--noite:#060f3b;--gelo:#a9ccff;--ceu:#5b9dff;--tinta:#0c1330;--sol:#ffb020;--g:max(5vw,18px);--ac:var(--azul)}
 [data-pag=elite]{--ac:#b3a585}
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:0}[hidden]{display:none!important}
-body{margin:0;background:var(--noite);color:#fff;font:500 15.5px/1.6 Gilroy,Urbanist,system-ui,sans-serif;letter-spacing:.025em;text-transform:uppercase;overflow-x:clip}
+body{margin:0;background:var(--noite);color:#fff;font:500 15.5px/1.6 Neira,Urbanist,system-ui,sans-serif;letter-spacing:.025em;text-transform:uppercase;overflow-x:clip}
 h1,h2,h3{font-weight:800;line-height:1.02;letter-spacing:-.012em;margin:0;text-wrap:balance}
 h2{font-size:clamp(33px,5.2vw,74px)}h3{font-size:21px;line-height:1.15}p{margin:0;max-width:56ch;text-wrap:pretty}img{display:block;max-width:100%}a{color:inherit}
 button,input,select,textarea{font:inherit;color:inherit;letter-spacing:inherit}button{cursor:pointer;text-transform:inherit}input,textarea,pre,.mn{text-transform:none;letter-spacing:0}::placeholder{text-transform:uppercase}
@@ -32,14 +27,14 @@ button,input,select,textarea{font:inherit;color:inherit;letter-spacing:inherit}b
 .cb{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:end}
 @media(max-width:600px){body{font-size:14.5px}}
 .tr1,.tr2{fill:none;stroke:#fff;stroke-dasharray:1}.tr1{stroke-width:1.4}.tr2{fill:none;stroke:url(#g30)!important;stroke-width:3.5!important;stroke-linecap:round}.tr2 path{stroke-dasharray:1 2}.tr1{stroke:#fff}.tr3{fill:url(#g30)}
-.ne{font-weight:400;font-style:normal;letter-spacing:.03em}.wk{font-family:Waking,Gilroy,Urbanist,serif;font-weight:400;font-style:normal;letter-spacing:.015em;font-size:1.06em}.ly .ne{display:block;font-size:.34em;line-height:1.5;letter-spacing:.34em}.ly .wk{font-size:1.02em;line-height:1}#dqt .ne{display:block;font-size:.4em;line-height:1.5;letter-spacing:.3em}.trt .wk,#dql .wk{font-size:1.12em;letter-spacing:.03em}.elx .ne{letter-spacing:.14em}.ob b .wk{font-size:1.12em}
+.ne{font-weight:400;font-style:normal;letter-spacing:.03em}.wk{font-family:Waking,Neira,Urbanist,serif;font-weight:400;font-style:normal;letter-spacing:.015em;font-size:1.06em}.ly .ne{display:block;font-size:.34em;line-height:1.5;letter-spacing:.34em}.ly .wk{font-size:1.02em;line-height:1}#dqt .ne{display:block;font-size:.4em;line-height:1.5;letter-spacing:.3em}.trt .wk,#dql .wk{font-size:1.12em;letter-spacing:.03em}.elx .ne{letter-spacing:.14em}.ob b .wk{font-size:1.12em}
 /* movimento ao rolar: só com .mv no html (sem JavaScript ou com movimento reduzido, tudo aparece parado) */
 .pl{display:inline-block;overflow:hidden;vertical-align:top;padding:.14em .04em .16em 0;margin:-.14em -.04em -.16em 0}.pl>span{display:inline-block;transition:transform .95s cubic-bezier(.16,.84,.24,1);transition-delay:calc(var(--i)*70ms)}.mv .pr0:not(.ve) .pl>span{transform:translateY(118%) rotate(5deg)}
 .mv .sb{transition:opacity .9s cubic-bezier(.16,.84,.24,1),translate .9s cubic-bezier(.16,.84,.24,1);transition-delay:calc(var(--i,0)*80ms)}.mv .sb:not(.ve){opacity:0;translate:0 46px}
 .mv .ct .q,.mv .ct>img,.mv .fi img{transition:clip-path 1.15s cubic-bezier(.65,0,.15,1);transition-delay:calc(var(--i,0)*90ms)}.mv .ct:not(.ve) .q,.mv .ct:not(.ve)>img{clip-path:inset(100% 0 0 0)}.mv .ct{transition:none}.mv .ct b,.mv .ct .m{transition:opacity .7s .45s,translate .7s .45s}.mv .ct:not(.ve) b,.mv .ct:not(.ve) .m{opacity:0;translate:0 18px}
 .mv [data-px]{scale:1.16;translate:0 calc(var(--y,0)*7%);will-change:translate}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-@font-face{font-family:Jost;font-weight:100 900;font-display:swap;src:url(fonts/jost-latin-wght-normal.woff2) format("woff2")}@font-face{font-family:Montserrat;font-weight:100 900;font-display:swap;src:url(fonts/montserrat-latin-wght-normal.woff2) format("woff2")}</style>
+@font-face{font-family:Jost;font-weight:100 900;font-display:swap;src:url(fonts/jost-latin-wght-normal.woff2) format("woff2")}@font-face{font-family:Montserrat;font-weight:100 900;font-display:swap;src:url(fonts/montserrat-latin-wght-normal.woff2) format("woff2")}@font-face{font-family:Neira;font-weight:100;font-display:swap;src:url(fonts/neira-100.woff2) format("woff2")}@font-face{font-family:Neira;font-weight:200;font-display:swap;src:url(fonts/neira-200.woff2) format("woff2")}@font-face{font-family:Neira;font-weight:300;font-display:swap;src:url(fonts/neira-300.woff2) format("woff2")}@font-face{font-family:Neira;font-weight:400;font-display:swap;src:url(fonts/neira-400.woff2) format("woff2")}@font-face{font-family:Neira;font-weight:500;font-display:swap;src:url(fonts/neira-500.woff2) format("woff2")}@font-face{font-family:Neira;font-weight:600;font-display:swap;src:url(fonts/neira-600.woff2) format("woff2")}@font-face{font-family:Neira;font-weight:700;font-display:swap;src:url(fonts/neira-700.woff2) format("woff2")}@font-face{font-family:Neira;font-weight:800;font-display:swap;src:url(fonts/neira-800.woff2) format("woff2")}</style>
 <style>
 .elx,[data-pag=elite] .co,[data-pag=elite] footer{background:#232322 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")!important}.elx .porta,.elx .cz2{background:none}
 .elx .wk{background:linear-gradient(90deg,#c2a283,#95775c);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}.elx .ne{color:#dfd2b0}.elx h2{color:#dfd2b0}.elx .porta h2{color:#fff}.ix button:hover .wk{background:linear-gradient(90deg,#ece2c8,#dfd2b0);-webkit-background-clip:text;background-clip:text}.ly .ne{color:#dfd2b0}.ly .wk{color:#fbf6e9}
@@ -646,9 +641,9 @@ body:not([data-pag=elite]):not([data-pag=vilismob]) .mg.on .tb0{animation:mTorre
 #vsl{position:absolute;inset:0;width:100%;height:100%;z-index:3}.pv0.an .lgv{opacity:0!important}.cor[data-c=vilismob]{background:#00305f;opacity:0;transition:opacity .3s}.cor[data-c=vilismob].s{opacity:1}.cor[data-c=vilismob].f{opacity:0;transition:opacity .3s,visibility 0s .3s}.cor[data-c=vilismob] i,.cor[data-c=vilismob] .lv{display:none!important}
 [data-l]{transform-box:fill-box;transform-origin:50% 50%}
 /* ===== TEMAS: cada marca com a sua letra, a sua cor e as suas formas ===== */
-body{--ft:Gilroy,Urbanist,system-ui,sans-serif}
+body{--ft:Neira,Urbanist,system-ui,sans-serif}
 /* VICENTE VIEIRA: azul real, Thin e Bold */
-body:not([data-pag=elite]):not([data-pag=vilismob]) .wk{font-family:Gilroy,Urbanist,sans-serif;font-weight:800;letter-spacing:-.015em;font-size:1em}
+body:not([data-pag=elite]):not([data-pag=vilismob]) .wk{font-family:Neira,Urbanist,sans-serif;font-weight:800;letter-spacing:-.015em;font-size:1em}
 body:not([data-pag=elite]):not([data-pag=vilismob]) .ne{font-weight:200}
 /* ELITE: preto, cinza e ouro. Waking nos títulos, Jost no texto */
 body[data-pag=elite]{--ft:Waking,Jost,serif;--ou:#dfd2b0;--azul:#b3a585;--tinta:#1f1f1e;--noite:#1f1f1e;--sol:#dfd2b0;--ac:#dfd2b0;background:#1f1f1e;font-family:Jost,Urbanist,sans-serif;font-weight:300;letter-spacing:.06em}
@@ -659,7 +654,7 @@ body[data-pag=elite]{--ft:Waking,Jost,serif;--ou:#dfd2b0;--azul:#b3a585;--tinta:
 [data-pag=elite] .b{background:none!important;color:#f3ecd8!important;box-shadow:inset 0 0 0 1px #b3a585;font-weight:400;letter-spacing:.16em;font-size:13px;border-radius:0;transition:background .35s,color .35s}
 [data-pag=elite] .b:hover,[data-pag=elite] .b:focus-visible{background:linear-gradient(90deg,#efe4c6,#b3a585)!important;color:#1f1f1e!important}
 [data-pag=elite] .nb a,[data-pag=elite] #lang{font-family:Jost,sans-serif;font-weight:300;letter-spacing:.1em}
-[data-pag] .nb a.vv,[data-pag] .nb a.vm{font-family:Gilroy,Urbanist,sans-serif;letter-spacing:.02em}
+[data-pag] .nb a.vv,[data-pag] .nb a.vm{font-family:Neira,Urbanist,sans-serif;letter-spacing:.02em}
 [data-pag=elite] .co{background:radial-gradient(70vw 60vw at 100% 0,#3a362c,#1f1f1e 62%)}
 [data-pag=elite] .co h2{font-size:clamp(34px,5.4vw,92px);line-height:1.05;background:linear-gradient(90deg,#f3e8c9,#b39a78);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.02em;padding-top:.12em}
 [data-pag=elite] .co address a:not(.mp):not(.mn){font-weight:300;letter-spacing:.08em}
@@ -801,6 +796,7 @@ html:not(.mv) .ds7{height:auto;--o:1}
 [data-pag=vilismob] .mg #nav>a:not(:first-child){font-size:clamp(13px,3.75vw,26px)!important}
 .mg .mm .vvm .mrk,.mg .mm [href="#vilismob"] .mrk{color:#fff}
 body:has(#tri3.on) #eta{opacity:0!important;visibility:hidden;pointer-events:none}
+@media(max-width:860px){.eta button{white-space:nowrap;color:#fff0;transition:color .3s;overflow:visible;font-size:12px}.eta button.at7{color:#fff}.eta button:nth-last-child(-n+2){text-align:right}}
 </style>
 <script>
 // Selo Vilismob: o retângulo abre, o V sai do retângulo, o M sai do V. No fim o vazio do V abre-se para o mar. t em segundos
@@ -1183,7 +1179,7 @@ function cena(s){if(!fl.offsetHeight)return;const p=fp(s),c=r01(s,A0,A1);
  if(s>.7)liga30p();parede(s,c);lema(s,c);const dom=c>0&&s<=A1||e3x>.0005;$('cv').style.visibility=dom?'hidden':'visible';if(film)$('mk').style.opacity=dom?1:0;
  const lt=Math.max(1-r01(p,.02,.06),s<=A1?r01(p,.885,.905):1-r01(p,PF,.93));nm($('tx'),lt);grupo($('tx'),s>A1?1:r01(c,.05,.23));mostra($('sub'),1-r01(p,.012,.045));
  caps.forEach((c,i)=>{const o=jan(p,JA[i]);mostra(c,o,0);c.classList.toggle('on',o>.02&&(p<JA[i][2]||o>.5))});
- {const o=1-r01(p,.905,.912);$('pula').style.opacity=o;$('pula').style.visibility=o>0?'':'hidden'}$('eta').style.opacity=jan(p,[.1,.13,.8,.83]);$('eta').style.pointerEvents=p>.1&&p<.83?'':'none';[...$('eta').children].forEach((b,i)=>b.style.setProperty('--f',r01(p,LIM[i],LIM[i+1])));
+ {const o=1-r01(p,.905,.912);$('pula').style.opacity=o;$('pula').style.visibility=o>0?'':'hidden'}$('eta').style.opacity=jan(p,[.1,.13,.8,.83]);$('eta').style.pointerEvents=p>.1&&p<.83?'':'none';[...$('eta').children].forEach((b,i,l)=>{b.style.setProperty('--f',r01(p,LIM[i],LIM[i+1]));b.classList.toggle('at7',p>=LIM[i]&&(p<LIM[i+1]||i==l.length-1)||!i&&p<LIM[0])});
  $('veu').style.opacity=jan(p,[.09,.125,.81,.86]);if(!dom)film.desenha(p,marca(),performance.now()/1000)}
 // a cena tem mar, barcos e nuvens: enquanto está à vista, desenha sempre. A resolução baixa sozinha em máquinas lentas
 let ua=0,md=0,nq=0,lento=0;const viva=s=>{const p=fp(s);return p>.13&&p<.875||festaViva};
