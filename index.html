@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <title>Grupo Vicente Vieira</title>
 <link rel="preload" href="fonts/neira-200.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/neira-800.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(self!==top&&matchMedia('(pointer:coarse)').matches&&screen.width<861&&innerWidth>screen.width*1.25){stop();const d=document.documentElement;d.innerHTML='<head><meta charset="utf-8"><title>Grupo Vicente Vieira</title></head><body style="margin:0;overflow:hidden;background:#fff"><iframe title="Grupo Vicente Vieira" allow="autoplay; fullscreen" allowfullscreen style="position:fixed;left:0;top:0;border:0;transform-origin:0 0"></iframe></body>';const f=d.querySelector('iframe'),m=()=>{const w=screen.width,k=innerWidth/w;f.style.width=w+'px';f.style.height=innerHeight/k+'px';f.style.transform='scale('+k+')'};m();addEventListener('resize',m);f.src=location.pathname+'?m'+location.hash}</script>
 <meta name="claude:search" content="Company website for a construction firm from Câmara de Lobos, Madeira. A scroll-driven 3D film with original music turns the white logo into a building above the bay. Visitors browse featured and past projects, areas of work and site news, with separate pages for the ELITE homes and the Vilismob developer.">
 <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,viewport-fit=cover">
 <link rel="preload" href="js/three.min.js" as="script"><link rel="preload" href="js/filme.js" as="script"><link rel="preload" href="js/maquinas.bin" as="fetch" crossorigin><link rel="preload" href="js/camioes.bin" as="fetch" crossorigin><link rel="preload" href="js/autogrua.bin" as="fetch" crossorigin><link rel="icon" href="favicon.ico?v=3" sizes="48x48"><link rel="icon" href="icones/favicon.svg?v=3" type="image/svg+xml"><link rel="apple-touch-icon" href="icones/apple-touch-icon.png?v=3"><link rel="manifest" href="manifest.json?v=3"><meta property="og:type" content="website"><meta property="og:title" content="Grupo Vicente Vieira"><meta property="og:description" content="Vicente Vieira, ELITE e Vilismob"><meta property="og:url" content="https://nunog-hash.github.io/vicente-vieira-construcoes/"><meta property="og:image" content="https://nunog-hash.github.io/vicente-vieira-construcoes/icones/partilha.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
@@ -1295,6 +1296,11 @@ html:not(.tm9) #direto .po:has(img[src*="boas-festas"]){--ib:calc(100svh - 250px
 /* notícias: o primeiro ecrã enche até à barra, sem tira branca; o topo fica liso, da cor da faixa do telefone */
 .tm9 #direto{min-height:100vh!important;min-height:100svh!important}
 .tm9 body[data-pag=casa] .top.ch0::before{opacity:0!important}
+/* abertura sem som: a coluna do meio é cinzenta e, enquanto lá está, a do canto espera */
+#ini7.vai.m2 .bz7{color:#8f8f87!important}
+#ini7 p,#ini7 .bz7{transition:opacity .45s}#ini7.vai.m2.sai7 p,#ini7.vai.m2.sai7 .bz7{opacity:0!important}
+html:has(#ini7.m2:not([hidden])) #topo #bs{opacity:0!important;visibility:hidden!important;pointer-events:none!important;transition:none!important}
+#topo.ini #bs{animation:bs9 .7s .1s both}@keyframes bs9{from{opacity:0}}
 </style>
 <script>
 // Selo Vilismob: o retângulo abre, o V sai do retângulo, o M sai do V. No fim o vazio do V abre-se para o mar. t em segundos
@@ -1855,9 +1861,9 @@ const calma=()=>{document.documentElement.classList.add('calmo');film=null;pv8=0
 // abertura: o logótipo original desenha-se, segura um instante e transforma-se no atual
 const em=evo($('mk')),e0=evo($('mk0'),'#ffffff'),e2=evo($('mk2')),e3=evo($('mk3'));let k2=0,auto=0;e0.cor('#97968e','#1e2462');
 document.querySelectorAll('.cap h2').forEach(h=>{h._l=()=>{const t=h.textContent;h.innerHTML=[...t].map((c,i)=>`<span style="--i:${i}">${c==' '?'&nbsp;':c}</span>`).join('')};h._l()});const suv=v=>(v=Math.min(1,Math.max(0,v)))*v*(3-2*v),zoom=(g,z)=>g.style.transform=z>1.0005?`translate(127.6px,77px) scale(${z}) translate(-127.6px,-77px)`:'';
-let fimAbre=()=>{};const abriu=new Promise(ok=>fimAbre=ok),KG=1.65,TA=15.4,tAb=T=>T<6*KG?T/KG:T-6*(KG-1);
+let fimAbre=()=>{};const fora7=()=>{const e=$('ini7');if(!e.classList.contains('m2')||e.classList.contains('sai7'))return;e.classList.add('sai7');setTimeout(()=>{e.classList.add('ja');e.classList.remove('m2','sai7');e.hidden=true},520)};const abriu=new Promise(ok=>fimAbre=ok),KG=1.65,TA=15.4,tAb=T=>T<6*KG?T/KG:T-6*(KG-1);
 // a música começa com a primeira imagem. Se o navegador só a deixar tocar depois de um toque, pede-o e entra no ponto certo
-const AB=Object.assign(new Audio('abertura.mp3'),{preload:'auto',volume:.9});let relogio=null;
+const AB=Object.assign(new Audio('abertura.mp3'),{preload:'auto',volume:.9});let relogio=null;AB.addEventListener('playing',()=>fora7());som.addEventListener('playing',()=>{if(!som.muted)fora7()});
 // guarda as músicas em memória, para se poder saltar para o ponto certo em qualquer alojamento
 for(const a of[AB,som]){const u=a.currentSrc||a.src;fetch(u).then(r=>r.ok?r.blob():0).then(b=>{if(!b||!a.paused)return;const x=URL.createObjectURL(b);a.onerror=()=>{a.onerror=null;a.src=u};a.src=x}).catch(()=>{})}
 const pede=()=>{$('som0').hidden=true};
@@ -1888,7 +1894,7 @@ const abreLogo=()=>{const o=$('orig'),sv=o.firstElementChild,D=document.document
  const f=()=>{const T=Math.max(0,(performance.now()-t0)/1000),t=tAb(T);
   if(branco){const w=r01(t,6.1,7.1),y=w<.5?4*w**3:1-(-2*w+2)**3/2;e0.obra(t);amostra9();D.style.setProperty('--cz',o.style.clipPath=`polygon(0 0,100% 0,100% ${128-160*y}%,0 ${140-160*y}%)`);if(y>.74)D.classList.remove('cz9');if(w>.55)D.classList.remove('br');if(w>=1){o.remove();branco=0;D.classList.remove('an9','cz9');D.classList.add('nbz');D.classList.remove('br')}}
   const K=r01(t,7,10.5),z=suv(r01(K,.45,.95));em(K);zoom($('mk'),1+(Z-1)*(1-z));ct9=z;nm($('tx'),0);
-  pos(s0(),r01(s0(),A0,A1));if(T<TA)requestAnimationFrame(f);else{fimAbre();if(film)cena(at);else pos(s0(),0)}};f()};
+  pos(s0(),r01(s0(),A0,A1));if(T<TA)requestAnimationFrame(f);else{fora7();fimAbre();if(film)cena(at);else pos(s0(),0)}};f()};
 const s0=()=>film?at:prog();
 const H8=(()=>{const P=a=>a.map(([x,y])=>[x*.19-8,y*.19+37]),A=[P([[452,36],[452,384],[86,384],[86,298],[53,310],[55,180],[105,160],[105,83],[285,83],[285,97]]),0],B=[P([[452,36],[1370,200],[1370,304],[1332,304],[1332,384],[452,384]]),0],no=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t],a=[75,44.59],b=[57.91,123.38],c=[129.85,123.38],d=[146.98,.05],e=[146.98,48.01],f=[191.52,71.12],h=[198.52,123.38],i=[140.43,123.38];A[1]=[d,c,b,no(b,a,.22),no(b,a,.25),no(b,a,.72),no(b,a,.76),a,no(a,d,.5),no(a,d,.52)];B[1]=[e,f,no(f,h,.5),no(f,h,.52),h,i];
  const Q=([x,y],k)=>{const s=1.9+1.35*k;return[(x-128)*s+(450+0*k),520+(y-(110+13.38*k))*s]};return{g:{A,B,Q,no}}})(),d8=(L,k)=>'M'+L[0].map((p,j)=>H8.g.Q(H8.g.no(p,L[1][j],k),k).map(v=>v.toFixed(1)).join(' ')).join('L')+'Z';
