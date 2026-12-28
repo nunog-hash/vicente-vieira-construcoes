@@ -24,3 +24,15 @@ https://github.com/zuujis-cc0/free-game-assets-cars
 Alterações: sem interior, menos polígonos, sem asas nem riscas, texturas juntas numa só
 imagem, vidros escurecidos, outras cores.
 https://github.com/osrf/gazebo_models
+
+Filme Elite Preces (video/elite-preces*.mp4)
+Filmagem de drone fornecida pelo cliente; projeto reconstruído a partir da imagem do projeto. Música original.
+Carros, com licença Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/),
+adaptados (menos polígonos, outras cores, sem interior):
+- Audi A5 Sportback S Line - 2021, de Unn Interativa: https://sketchfab.com/3d-models/audi-a5-sportback-s-line-2021-aa9b8d495d324fa1adfe6eab519e21a9
+- Audi e-Tron GT - made with Blender, de gbarzu: https://sketchfab.com/3d-models/audi-e-tron-gt-made-with-blender-a48a8c4ac4474c47b8ddf5bba754db40
+- Mercedes-Benz Maybach 2022, de Mpgs Studios: https://sketchfab.com/3d-models/mercedes-benz-maybach-2022-979f37a878f04b2a8d888b62ea6027e9
+- Peugeot 508, de Car2022: https://sketchfab.com/3d-models/peugeot-508-8192f18de3d2431197c9e707666212c7
+- Peugeot-408-2024-High-Quality-3d-model, de syyzmanski: https://sketchfab.com/3d-models/peugeot-408-2024-high-quality-3d-model-e89f96fcd0164abdbf99438534e3eafc
+- Land Rover Range Rover Sport - 2023, de Unn Interativa: https://sketchfab.com/3d-models/land-rover-range-rover-sport-2023-640826210d2a4be9ae6e638fec1e84fa
+- 2021 Tesla Model Y, de tonielpro520: https://sketchfab.com/3d-models/2021-tesla-model-y-59e2ead369984b1a85c800ff6cf6789d
