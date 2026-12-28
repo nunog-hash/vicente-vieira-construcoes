@@ -1288,6 +1288,10 @@ html:not(.tm9) #direto .po:has(img[src*="boas-festas"]){--ib:calc(100svh - 250px
 .sb9 path{animation:sb9 1.7s ease-in-out infinite}.sb9 path+path{animation-delay:.22s}
 @keyframes sb9{0%,100%{opacity:.25;transform:translateY(-3px)}45%{opacity:1;transform:translateY(3px)}}
 @media(prefers-reduced-motion:reduce){.sb9 path{animation:none}}
+/* Participações: O GRUPO, A SOCIEDADE, O EDIFÍCIO maiores e em bold */
+.pa8 .tp8 li>b{font-size:clamp(28px,2.3vw,40px)!important;font-weight:800!important;line-height:1.1!important;letter-spacing:-.005em}
+@media(max-width:860px){.pa8 .tp8 li>b{margin-bottom:6px}}
+@media(min-width:861px){.pa8 .tp8 ol{max-width:820px}.pa8 .tp8 li{grid-template-columns:clamp(210px,17.5vw,310px) minmax(0,1fr)}.pa8 .tp8 li>b{font-size:clamp(26px,2.1vw,38px)!important;white-space:nowrap}}
 </style>
 <script>
 // Selo Vilismob: o retângulo abre, o V sai do retângulo, o M sai do V. No fim o vazio do V abre-se para o mar. t em segundos
