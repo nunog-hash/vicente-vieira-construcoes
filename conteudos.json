@@ -3467,8 +3467,8 @@
 {
 "pagina": "Início",
 "chave": "ninguem-levanta-uma-casa-sozinho",
-"pt": "Ninguém levanta uma casa sozinho.",
-"en": "Nobody raises a house alone."
+"pt": "Ninguém levanta um edifício sozinho.",
+"en": "Nobody raises a building alone."
 },
 {
 "pagina": "Início",
@@ -3485,8 +3485,8 @@
 {
 "pagina": "Início",
 "chave": "acende-se-uma-luz-a-promessa-esta",
-"pt": "Acende-se uma luz. A promessa está cumprida.",
-"en": "A light comes on. The promise is kept."
+"pt": "Acende-se uma luz.<br><b>A promessa está cumprida.</b>",
+"en": "A light comes on.<br><b>The promise is kept.</b>"
 },
 {
 "pagina": "Início",
