@@ -5,13 +5,9 @@
  "lang": "pt-PT",
  "start_url": "./",
  "scope": "./",
- "display": "fullscreen",
- "display_override": [
-  "fullscreen",
-  "standalone"
- ],
+ "display": "standalone",
  "background_color": "#244ee2",
- "theme_color": "#141414",
+ "theme_color": "#244ee2",
  "icons": [
   {
    "src": "icones/icone-192.png?v=4",
