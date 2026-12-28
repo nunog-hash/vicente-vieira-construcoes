@@ -14,16 +14,9 @@ Autogrua do filme (js/autogrua.bin, js/autogrua.jpg)
 "Mobile Crane", mint.gg, CC0 1.0 (domínio público): https://mint.gg/free-3d-models/mobile-crane
 Alterações: separada em peças articuladas, lança telescópica e logótipo acrescentados.
 
-Carros do filme (js/carros8.bin, js/carros8.webp)
-"Hatchback", "Prius Hybrid", "Pickup" e "SUV", gazebo_models, Copyright 2012 Nathan Koenig.
-Licença Creative Commons Attribution 3.0: https://creativecommons.org/licenses/by/3.0/
-Descapotável: "vehicle_example", ASAM OpenMATERIAL 3D, (C) 2024 BMW AG e Persival GmbH.
-Licença Mozilla Public License 2.0; original em https://github.com/asam-ev/OpenMATERIAL-3D
-Familiar, coupé e berlina: "skipjack", "quickstep" e "broadside", Zuujis, CC0 1.0:
-https://github.com/zuujis-cc0/free-game-assets-cars
-Alterações: sem interior, menos polígonos, sem asas nem riscas, texturas juntas numa só
-imagem, vidros escurecidos, outras cores.
-https://github.com/osrf/gazebo_models
+Carros do filme (js/carros9.bin, js/carros9.webp)
+Os mesmos modelos do filme Elite Preces, com os autores e a licença CC BY 4.0 indicados abaixo.
+Alterações: menos polígonos, cores simples, rodas separadas para girarem e virarem.
 
 Filme Elite Preces (video/elite-preces*.mp4)
 Filmagem de drone fornecida pelo cliente; projeto reconstruído a partir da imagem do projeto. Música original.
