@@ -4666,9 +4666,9 @@
   },
   {
    "pagina": "Menu, contacto e rodapé",
-   "chave": "telefone-ou-email",
-   "pt": "Telefone ou email",
-   "en": "Phone or email"
+   "chave": "email-9",
+   "pt": "Email",
+   "en": "Email"
   },
   {
    "pagina": "Menu, contacto e rodapé",
@@ -4679,8 +4679,8 @@
   {
    "pagina": "Menu, contacto e rodapé",
    "chave": "preparar-pedido",
-   "pt": "Preparar pedido",
-   "en": "Prepare enquiry"
+   "pt": "Enviar pedido",
+   "en": "Send enquiry"
   },
   {
    "pagina": "Menu, contacto e rodapé",
@@ -4844,7 +4844,31 @@
   {
    "chave": "onesignal",
    "valor": ""
+  },
+  {
+   "chave": "formulario",
+   "valor": ""
   }
  ],
- "folha": "https://docs.google.com/spreadsheets/d/1rKKgIaX8XexS8snC4VpO3yv47m0sBGmBXOEbw6WeOzA/edit"
+ "folha": "https://docs.google.com/spreadsheets/d/1rKKgIaX8XexS8snC4VpO3yv47m0sBGmBXOEbw6WeOzA/edit",
+ "assuntos": [
+  {
+   "assunto": "Construir uma casa",
+   "ingles": "Building a house",
+   "email": "",
+   "mostrar": "sim"
+  },
+  {
+   "assunto": "Reabilitar ou remodelar",
+   "ingles": "Rehabilitation or refurbishment",
+   "email": "",
+   "mostrar": "sim"
+  },
+  {
+   "assunto": "Outro assunto",
+   "ingles": "Something else",
+   "email": "",
+   "mostrar": "sim"
+  }
+ ]
 }
