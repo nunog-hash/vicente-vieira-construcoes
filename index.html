@@ -1280,18 +1280,21 @@ html:not(.tm9) #direto .po:has(img[src*="boas-festas"]){--ib:calc(100svh - 250px
 .tm9 .st9.e{place-items:center start;padding-left:6px}.tm9 .st9.e svg{width:8px;height:16px;animation-name:st9e}
 @keyframes st9{0%,60%,100%{transform:none}30%{transform:translateX(5px)}}@keyframes st9e{0%,60%,100%{transform:scaleX(-1)}30%{transform:translateX(-3px) scaleX(-1)}}
 @media(prefers-reduced-motion:reduce){.tm9 .st9 svg{animation:none}.tm9 .st9.e svg{transform:scaleX(-1)}}
-/* seta para baixo, presa à barra das marcas */
+/* seta para baixo: flutua sozinha acima da barra das marcas */
 .sb9{display:none}
-.tm9 .sb9{display:grid;place-items:center;position:absolute;left:50%;bottom:calc(100% - 1px);width:92px;height:40px;margin:0 0 0 -46px;padding:3px 0 0;border:0;border-radius:0;background:inherit;color:inherit;clip-path:polygon(15% 0,85% 0,100% 100%,0 100%);opacity:0;transform:translateY(100%);pointer-events:none;transition:opacity .25s,transform .35s cubic-bezier(.4,0,1,1)}
-.tm9 .sb9.on{opacity:1;transform:none;pointer-events:auto;transition:opacity .4s .9s,transform .7s .9s cubic-bezier(.2,.8,.2,1)}
-.tm9 .ba9 .sb9 svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2.2;overflow:visible}
-.sb9 path{animation:sb9 1.7s ease-in-out infinite}.sb9 path+path{animation-delay:.22s}
-@keyframes sb9{0%,100%{opacity:.25;transform:translateY(-3px)}45%{opacity:1;transform:translateY(3px)}}
-@media(prefers-reduced-motion:reduce){.sb9 path{animation:none}}
-/* Participações: O GRUPO, A SOCIEDADE, O EDIFÍCIO maiores e em bold */
-.pa8 .tp8 li>b{font-size:clamp(28px,2.3vw,40px)!important;font-weight:800!important;line-height:1.1!important;letter-spacing:-.005em}
-@media(max-width:860px){.pa8 .tp8 li>b{margin-bottom:6px}}
-@media(min-width:861px){.pa8 .tp8 ol{max-width:820px}.pa8 .tp8 li{grid-template-columns:clamp(210px,17.5vw,310px) minmax(0,1fr)}.pa8 .tp8 li>b{font-size:clamp(26px,2.1vw,38px)!important;white-space:nowrap}}
+.tm9 .sb9{display:grid;place-items:center;position:fixed;z-index:39;left:50%;bottom:calc(66px + 3px + env(safe-area-inset-bottom));width:64px;height:44px;margin:0 0 0 -32px;padding:0;border:0;background:none;color:#fff;opacity:0;pointer-events:none;transform:translateY(-14px);transition:opacity .25s,transform .4s}
+.tm9 .sb9.on{opacity:1;transform:none;pointer-events:auto;transition:opacity .8s .9s,transform 1s .9s cubic-bezier(.2,.8,.2,1)}
+.tm9 .sb9[data-c=grupo]{mix-blend-mode:difference;color:#eceae6}
+.tm9:has(.mg.on) .sb9{opacity:0;pointer-events:none;transition-delay:0s}
+.sb9 svg{width:27px;height:30px;fill:none;stroke:currentColor;stroke-width:2.3;overflow:visible;animation:fl9 2.6s ease-in-out infinite}
+.tm9 .sb9:not([data-c=grupo]) svg{filter:drop-shadow(0 6px 9px #000a) drop-shadow(0 1px 2px #0006)}
+.sb9 path{animation:sb9 2.6s ease-in-out infinite}.sb9 path:nth-child(2){animation-delay:.2s}.sb9 path:nth-child(3){animation-delay:.4s}
+@keyframes fl9{0%,100%{transform:translateY(-3px)}50%{transform:translateY(4px)}}
+@keyframes sb9{0%,100%{opacity:.32}40%{opacity:1}75%{opacity:.32}}
+@media(prefers-reduced-motion:reduce){.sb9 svg,.sb9 path{animation:none}}
+/* notícias: o primeiro ecrã enche até à barra, sem tira branca; o topo fica liso, da cor da faixa do telefone */
+.tm9 #direto{min-height:100vh!important;min-height:100svh!important}
+.tm9 body[data-pag=casa] .top.ch0::before{opacity:0!important}
 </style>
 <script>
 // Selo Vilismob: o retângulo abre, o V sai do retângulo, o M sai do V. No fim o vazio do V abre-se para o mar. t em segundos
@@ -1792,7 +1795,7 @@ const liga99=e=>{if(feito.has(e))return;feito.add(e);const f=d=>{const k=documen
  o={e,a:f(-1),b:f(1),v:false,im(){const i=[...e.querySelectorAll('img,video')].find(i=>i.offsetHeight>60),r=e.getBoundingClientRect(),q=i&&i.getBoundingClientRect();return q?q.top-r.top+q.height/2:e.offsetHeight/2}};todos.add(o);e.classList.add('mx9');let n=0;const g=()=>{if(!n)n=requestAnimationFrame(()=>{n=0;poe99(o)})};e.addEventListener('scroll',g,{passive:true});new ResizeObserver(g).observe(e);new MutationObserver(g).observe(e,{childList:true});new IntersectionObserver(x=>{o.v=x[x.length-1].isIntersecting;g()}).observe(e);g()};
 const ve99=()=>{for(const e of document.querySelectorAll(X9))liga99(e)};let n9=0;new MutationObserver(()=>{if(!n9)n9=setTimeout(()=>{n9=0;ve99()},250)}).observe(document.body,{childList:true,subtree:true});ve99();new ResizeObserver(()=>{for(const o of todos)if(o.v)poe99(o)}).observe(document.body)}
 // barra das marcas
-{const b=$('ba9'),D=document.documentElement;let y0=scrollY;const cor9=()=>{const e=passa0||esp(V);b.dataset.c=e;b.style.setProperty('--n',['grupo','casa','elite','vilismob'].indexOf(e));for(const a of b.children)a.toggleAttribute('aria-current',a.dataset.ba==e)};window.bar9=cor9;const s9=document.createElement('button');s9.type='button';s9.className='sb9';s9.setAttribute('aria-label',T('Descer','Scroll down'));s9.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3.5 12 11 21 3.5"/><path d="M3 12.5 12 20 21 12.5"/></svg>';s9.onclick=()=>scrollBy({top:innerHeight*.78,behavior:mexe9()?'smooth':'auto'});b.append(s9);const f=()=>{const y=scrollY;cor9();{const S=V=='casa'&&!SF()?Math.round($('direto').getBoundingClientRect().top+y):0,on=!passa0&&V!='elite'&&y>S-30&&y<S+24;s9.classList.toggle('on',on);s9.tabIndex=on?0:-1}const filme9=V=='casa'&&!SF()&&y<innerHeight*.6,fim=y+innerHeight>D.scrollHeight-40;if(!filme9&&y<=120)b.classList.remove('some9');if(Math.abs(y-y0)>8||filme9){b.classList.toggle('some9',filme9||y>y0&&y>120&&!fim);y0=y}};addEventListener('scroll',f,{passive:true});setInterval(f,500);f()}
+{const b=$('ba9'),D=document.documentElement;let y0=scrollY;const cor9=()=>{const e=passa0||esp(V);b.dataset.c=e;b.style.setProperty('--n',['grupo','casa','elite','vilismob'].indexOf(e));for(const a of b.children)a.toggleAttribute('aria-current',a.dataset.ba==e)};window.bar9=cor9;const s9=document.createElement('button');s9.type='button';s9.className='sb9';s9.setAttribute('aria-label',T('Descer','Scroll down'));s9.innerHTML='<svg viewBox="0 0 24 27" aria-hidden="true"><path d="M2 1.5 12 9 22 1.5"/><path d="M2 9.5 12 17 22 9.5"/><path d="M2 17.5 12 25 22 17.5"/></svg>';s9.onclick=()=>scrollBy({top:innerHeight*.78,behavior:mexe9()?'smooth':'auto'});document.body.append(s9);const f=()=>{const y=scrollY;cor9();{const S=V=='casa'&&!SF()?Math.round($('direto').getBoundingClientRect().top+y):0,on=!passa0&&V!='elite'&&y>S-30&&y<S+24;s9.classList.toggle('on',on&&!b.classList.contains('some9'));s9.dataset.c=b.dataset.c;s9.tabIndex=on?0:-1}const filme9=V=='casa'&&!SF()&&y<innerHeight*.6,fim=y+innerHeight>D.scrollHeight-40;if(!filme9&&y<=120)b.classList.remove('some9');if(Math.abs(y-y0)>8||filme9){b.classList.toggle('some9',filme9||y>y0&&y>120&&!fim);y0=y}};addEventListener('scroll',f,{passive:true});setInterval(f,500);f()}
 let t9=0,d9=0;const as9=()=>{clearTimeout(t9);t9=setTimeout(()=>{if(d9||V!='casa'||SF()||!film||play)return;const h=innerHeight,y=scrollY;if(y>4&&y<h-4)scrollTo({top:y>h*.22?h:0,behavior:'smooth'})},170)};addEventListener('touchstart',()=>d9=1,{passive:true});for(const e of['touchend','touchcancel'])addEventListener(e,()=>{d9=0;as9()},{passive:true});addEventListener('scroll',as9,{passive:true})}
 setInterval(()=>{const e=quer();if(e&&(e!=agora0||AU[e]&&AU[e].paused))amb()},900);
 let ms9=-1,mv9=0,vol9=0;setInterval(()=>{const D=document.documentElement;if(V!='casa'||!film||!mov||SF()||document.hidden||D.classList.contains('calmo')||relogio&&relogio()<TA||play||a9||!AB.paused){ms9=-1;vol9=0;return}
