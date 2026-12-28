@@ -3413,8 +3413,8 @@
 {
 "pagina": "Início",
 "chave": "o-que-segura-uma-casa-e-o",
-"pt": "O que segura uma casa é o que nunca se vê.",
-"en": "What holds a house up is what no one ever sees."
+"pt": "O que segura um edifício<br><b>é o que nunca se vê, mas o que garante o futuro.</b>",
+"en": "What holds a building up<br><b>is what no one ever sees, but what secures the future.</b>"
 },
 {
 "pagina": "Início",
@@ -4366,9 +4366,9 @@
 },
 {
 "pagina": "Legal",
-"chave": "gr-tudo-comecou-com-uma-obra",
-"pt": "Tudo começou<br><b>com uma obra</b>",
-"en": "It all began<br><b>with one building job</b>"
+"chave": "gr-tudo-comecou-com-uma-oportunidade",
+"pt": "Tudo começou<br><b>com uma oportunidade</b>",
+"en": "It all began<br><b>with one opportunity</b>"
 },
 {
 "pagina": "Legal",
