@@ -1301,11 +1301,8 @@ html:not(.tm9) #direto .po:has(img[src*="boas-festas"]){--ib:calc(100svh - 250px
 #ini7 p,#ini7 .bz7{transition:opacity .45s}#ini7.vai.m2.sai7 p,#ini7.vai.m2.sai7 .bz7{opacity:0!important}
 html:has(#ini7.m2:not([hidden])) #topo #bs{opacity:0!important;visibility:hidden!important;pointer-events:none!important;transition:none!important}
 #topo.ini #bs{animation:bs9 .7s .1s both}@keyframes bs9{from{opacity:0}}
-/* aplicação: saltar intro durante a abertura e o filme */
-.app9 #pula{display:flex!important;justify-content:center;min-width:180px;min-height:48px!important;bottom:calc(6px + env(safe-area-inset-bottom))!important;z-index:9!important;font-size:12.5px!important;transition:color .5s}
-.app9.br #pula{color:#8f8f87!important;text-shadow:none}.app9.esp7 #pula,.app9.calmo #pula{display:none!important}
-.app9 #ini7.vai.m2 p{bottom:88px!important}.app9 #ini7.vai.m2 .bz7{padding-bottom:88px!important}
-.app9.tm9 .palco .cap{margin-bottom:72px!important}.app9.tm9 #eta{padding-bottom:62px!important}
+/* saltar intro: sem botão. Fica só para quem navega com o teclado */
+#pula{display:none!important}#pu7{opacity:0!important;pointer-events:none!important}#ini7:not(.vai) #pu7:focus-visible{opacity:1!important;pointer-events:auto!important}
 .ap9 .ct7{display:none!important}.tm9 :is(#palco,#ini7,#topo,#ba9){-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 /* fim do filme: ELITE maior, Vilismob com símbolo e nome */
 #tri3 .lgv9{display:flex;align-items:center;justify-content:center;gap:.5em;filter:brightness(0) invert(1);font-size:clamp(12px,1.05vw,19px)}#tri3 .lgv9 img{display:block;width:auto;height:2.1em}#tri3 .lgv9 img+img{height:.98em}#tri3 a[href="#vilismob"] svg{display:none!important}
@@ -1876,7 +1873,11 @@ const calma=()=>{document.documentElement.classList.add('calmo');film=null;pv8=0
 // abertura: o logótipo original desenha-se, segura um instante e transforma-se no atual
 const em=evo($('mk')),e0=evo($('mk0'),'#ffffff'),e2=evo($('mk2')),e3=evo($('mk3'));let k2=0,auto=0;e0.cor('#97968e','#1e2462');
 document.querySelectorAll('.cap h2').forEach(h=>{h._l=()=>{const t=h.textContent;h.innerHTML=[...t].map((c,i)=>`<span style="--i:${i}">${c==' '?'&nbsp;':c}</span>`).join('')};h._l()});const suv=v=>(v=Math.min(1,Math.max(0,v)))*v*(3-2*v),zoom=(g,z)=>g.style.transform=z>1.0005?`translate(127.6px,77px) scale(${z}) translate(-127.6px,-77px)`:'';
-const APP9=matchMedia('(display-mode:standalone)').matches||matchMedia('(display-mode:fullscreen)').matches||navigator.standalone===true;if(TM9||APP9)document.documentElement.classList.add('app9');let fimAbre=()=>{};const fora7=()=>{const e=$('ini7');if(!e.classList.contains('m2')||e.classList.contains('sai7'))return;e.classList.add('sai7');setTimeout(()=>{e.classList.add('ja');e.classList.remove('m2','sai7');e.hidden=true},520)};const abriu=new Promise(ok=>fimAbre=ok),KG=1.65,TA=15.4,tAb=T=>T<6*KG?T/KG:T-6*(KG-1);
+const APP9=matchMedia('(display-mode:standalone)').matches||matchMedia('(display-mode:fullscreen)').matches||navigator.standalone===true;if(TM9||APP9)document.documentElement.classList.add('app9');if(TM9){let h=0,y0=0,x0=0,tv=0,ok=0;const vale=()=>V=='casa'&&!SF()&&$('topo').classList.contains('ini')&&scrollY<innerHeight*.5;
+addEventListener('touchstart',e=>{clearTimeout(tv);ok=0;h=0;if(e.touches.length!=1||!vale()||e.target.closest?.('button,a'))return;h=performance.now();y0=e.touches[0].clientY;x0=e.touches[0].clientX;tv=setTimeout(()=>{try{navigator.vibrate?.(18)}catch{}},2000)},{capture:true,passive:true});
+addEventListener('touchmove',e=>{if(ok){e.preventDefault();e.stopImmediatePropagation();return}if(!h)return;const d=y0-e.touches[0].clientY,q=performance.now()-h;if(q<1950){if(Math.abs(d)>14||Math.abs(e.touches[0].clientX-x0)>14){h=0;clearTimeout(tv)}return}if(d<8){if(d<-14)h=0;return}ok=1;h=0;e.preventDefault();e.stopImmediatePropagation();$(document.documentElement.classList.contains('esp7')?'pu7':'pula').click()},{capture:true,passive:false});
+for(const t of['touchend','touchcancel'])addEventListener(t,e=>{clearTimeout(tv);h=0;if(ok){ok=0;e.stopImmediatePropagation()}},{capture:true,passive:true});addEventListener('contextmenu',e=>{if(vale())e.preventDefault()})}
+let fimAbre=()=>{};const fora7=()=>{const e=$('ini7');if(!e.classList.contains('m2')||e.classList.contains('sai7'))return;e.classList.add('sai7');setTimeout(()=>{e.classList.add('ja');e.classList.remove('m2','sai7');e.hidden=true},520)};const abriu=new Promise(ok=>fimAbre=ok),KG=1.65,TA=15.4,tAb=T=>T<6*KG?T/KG:T-6*(KG-1);
 // a música começa com a primeira imagem. Se o navegador só a deixar tocar depois de um toque, pede-o e entra no ponto certo
 const AB=Object.assign(new Audio('abertura.mp3'),{preload:'auto',volume:.9});let relogio=null;AB.addEventListener('playing',()=>fora7());som.addEventListener('playing',()=>{if(!som.muted)fora7()});
 // guarda as músicas em memória, para se poder saltar para o ponto certo em qualquer alojamento
