@@ -1396,8 +1396,8 @@ const evo=(g,fundo='#244ee2')=>{
    for(const e of[o.vi,o.ca])e.style.display=fora?'none':'';o.cr.style.display='none';o.w.style.display=t<T[0]?'none':'';
    const r=`rotate(${b} ${o.xm} ${TP})`;o.w.setAttribute('transform',t<T[1]?`${r} translate(0 ${h})`:'');o.vi.setAttribute('transform',`${r} translate(0 ${g2})`);o.ca.setAttribute('transform',r);
    const y=o.y-62+g2,a=o.hw+26;o.ca.setAttribute('d',`M${o.xm} ${TP}V${y-150}M${o.xm-a+30} ${y}L${o.xm} ${y-120}L${o.xm+a-30} ${y}M${o.xm-16} ${y-150}h32v34h-32z`)});
-  const u=S(4.6,5.6);so.style.clipPath=u<1?`inset(-20% ${100-100*u}% -40% 0)`:''};
- F.fimObra=()=>{li.style.visibility='';so.style.clipPath='';li.style.strokeDasharray='';if(W){W.cc.setAttribute('d','M-90-90H1500V500H-90z');W.gr.style.display='none';W.p.forEach(o=>{o.w.removeAttribute('transform');o.w.style.display=''})}};
+  const u=S(4.6,5.6);so.style.opacity=u};
+ F.fimObra=()=>{li.style.visibility='';so.style.opacity='';li.style.strokeDasharray='';if(W){W.cc.setAttribute('d','M-90-90H1500V500H-90z');W.gr.style.display='none';W.p.forEach(o=>{o.w.removeAttribute('transform');o.w.style.display=''})}};
  F.entra=u=>{F(0);const S=(v=>(v=Math.min(1,Math.max(0,v)))*v*(3-2*v))(u);g.style.opacity=S};
  return F};
 
@@ -1671,7 +1671,7 @@ const A0=.86,A1=.955,PF=.912,fp=s=>s<A0?s*PF/A0:s<A1?PF:PF+(s-A1)/(1-A1)*(1-PF),
 const TM9=matchMedia('(pointer:coarse)').matches&&Math.min(innerWidth,screen.width||9999)<861;if(TM9)document.documentElement.classList.add('tm9');let pv8=0;const ir9=p=>{if(!TM9)return scrollTo(0,vai(p));if(p>A1){para();if(scrollY<innerHeight*.5)$('direto').scrollIntoView({behavior:'smooth',block:'start'});p=A1}pv8=p;rola()};
 const prog=()=>{if(TM9)return pv8;const b=fl.getBoundingClientRect();return A1*Math.min(1,Math.max(0,-b.top/(b.height-innerHeight)))};
 const marca=()=>{const b=$('lock').getBoundingClientRect(),o=$('palco').getBoundingClientRect(),k=b.width/255.18;return{left:b.left-o.left+57.91*k,top:b.top-o.top,width:140.61*k,height:123.38*k}};
-if(TM9&&matchMedia('(display-mode:standalone)').matches){let j=0;addEventListener('click',()=>{if(j||document.fullscreenElement)return;j=1;document.documentElement.requestFullscreen?.({navigationUI:'hide'}).catch(()=>{j=0})},true);document.addEventListener('fullscreenchange',()=>setTimeout(()=>{if(film){LH=0;mede()}},150))}
+if(TM9&&matchMedia('(display-mode:standalone)').matches){let j=0;for(const e of['pointerup','touchend','click','keydown'])addEventListener(e,()=>{if(j||document.fullscreenElement)return;j=1;document.documentElement.requestFullscreen?.({navigationUI:'hide'}).catch(()=>{j=0})},{capture:true,passive:true});document.addEventListener('fullscreenchange',()=>setTimeout(()=>{if(film){LH=0;mede()}},150))}
 const mede=()=>{const b=$('palco').getBoundingClientRect();if(Math.abs(b.width-LW)<1&&Math.abs(b.height-LH)<110)return;LW=b.width;LH=b.height;aplica();if($('fes').getContext)requestAnimationFrame(()=>film&&V=='casa'&&cena(at))};
 const aplica=()=>film.tamanho(LW,LH,Math.max(.6,Math.min(devicePixelRatio||1,LW<700?1.6:1.5)*q));
 // assinatura dos 30 anos: linha, algarismos desenhados, palavra
