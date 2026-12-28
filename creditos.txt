@@ -13,3 +13,9 @@ Tipos de letra Urbanist, Jost, Montserrat e Allura: SIL Open Font License 1.1 (p
 Autogrua do filme (js/autogrua.bin, js/autogrua.jpg)
 "Mobile Crane", mint.gg, CC0 1.0 (domínio público): https://mint.gg/free-3d-models/mobile-crane
 Alterações: separada em peças articuladas, lança telescópica e logótipo acrescentados.
+
+Carros do filme (js/carros.bin, js/carros.webp)
+"Hatchback", "Prius Hybrid" e "Pickup", gazebo_models, Copyright 2012 Nathan Koenig. Licença
+Creative Commons Attribution 3.0: https://creativecommons.org/licenses/by/3.0/
+Alterações: sem interior, texturas juntas numa só imagem, vidros escurecidos, outras cores.
+https://github.com/osrf/gazebo_models
