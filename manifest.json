@@ -1,7 +1,7 @@
 {
- "name": "Grupo Vicente Vieira",
- "short_name": "Grupo Vicente Vieira",
- "description": "Vicente Vieira, ELITE e Vilismob",
+ "name": "GRUPO VICENTE VIEIRA",
+ "short_name": "GRUPO VICENTE VIEIRA",
+ "description": "VICENTE VIEIRA CONSTRUÇÕES, ELITE E VILISMOB. VERSÃO 2.0.1 - 20262812. Criado e Desenvolvido por: © concor_ência™ PUBLICIDADE - 2027",
  "lang": "pt-PT",
  "start_url": "./",
  "scope": "./",
@@ -32,8 +32,8 @@
  ],
  "shortcuts": [
   {
-   "name": "Vicente Vieira Construções",
-   "short_name": "Vicente Vieira Construções",
+   "name": "VICENTE VIEIRA CONSTRUÇÕES",
+   "short_name": "VICENTE VIEIRA CONSTRUÇÕES",
    "url": "./#direto",
    "icons": [
     {
@@ -44,8 +44,8 @@
    ]
   },
   {
-   "name": "Vilismob",
-   "short_name": "Vilismob",
+   "name": "VILISMOB",
+   "short_name": "VILISMOB",
    "url": "./#vilismob",
    "icons": [
     {
@@ -68,8 +68,8 @@
    ]
   },
   {
-   "name": "Vicente Vieira Grupo",
-   "short_name": "Vicente Vieira Grupo",
+   "name": "VICENTE VIEIRA GRUPO",
+   "short_name": "VICENTE VIEIRA GRUPO",
    "url": "./#grupo",
    "icons": [
     {
@@ -78,6 +78,50 @@
      "type": "image/png"
     }
    ]
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "ecras/tel-1.jpg",
+   "sizes": "1080x2340",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Vicente Vieira Construções: em obra"
+  },
+  {
+   "src": "ecras/tel-2.jpg",
+   "sizes": "1080x2340",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "ELITE Ilhéu"
+  },
+  {
+   "src": "ecras/tel-3.jpg",
+   "sizes": "1080x2340",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Vilismob"
+  },
+  {
+   "src": "ecras/tel-4.jpg",
+   "sizes": "1080x2340",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "ELITE Preces"
+  },
+  {
+   "src": "ecras/pc-1.jpg",
+   "sizes": "1440x900",
+   "type": "image/jpeg",
+   "form_factor": "wide",
+   "label": "ELITE Preces"
+  },
+  {
+   "src": "ecras/pc-2.jpg",
+   "sizes": "1440x900",
+   "type": "image/jpeg",
+   "form_factor": "wide",
+   "label": "Vilismob"
   }
  ]
 }
