@@ -2314,7 +2314,7 @@ q.querySelector('button').onclick=()=>{q.hidden=true;e.focus()};Q('.mx9').onclic
 /* ligações do rodapé, em todas as marcas: peso normal, sem sublinhado, branco a 25% */
 footer .lr1 a{font-weight:400!important;text-decoration:none!important;color:rgba(255,255,255,.25)!important;transition:color .2s}footer .lr1 a+a::before{background:#fff!important;opacity:.25!important}footer .lr1 a:is(:hover,:focus-visible,:active){color:#fff!important}
 /* Elite Preces: o nome por baixo do logótipo, com a mesma largura */
-.dp9 .tp99 h2{--w9:clamp(220px,23vw,370px);display:grid;justify-items:start;gap:calc(var(--w9)*.055);font-size:16px}.dp9 .tp99 h2 .ne{margin:0!important;display:block;width:var(--w9);letter-spacing:0!important;background:none!important}.dp9 .tp99 h2 .ne svg{display:block!important;width:100%!important;height:auto!important;aspect-ratio:640/272;margin:0!important;fill:#d9c492!important;color:#d9c492}.dp9 .tp99 h2 .ne span{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.dp9 .tp99 h2 .wk{margin:0 0 0 calc(var(--w9)*-0.0135)!important;display:block;font-size:calc(var(--w9)*0.2879)!important;letter-spacing:.02em!important;line-height:.8;white-space:nowrap}
+.dp9 .tp99 h2{display:block}.dp9 .tp99 h2 .ne{margin:0 0 clamp(14px,1.5vw,24px)!important;display:block!important;width:auto;height:auto!important;letter-spacing:0!important;line-height:0;background:none!important}.dp9 .tp99 h2 .ne svg{display:block!important;width:clamp(72px,7.5vw,112px)!important;height:auto!important;aspect-ratio:640/272;margin:0!important;fill:#d9c492!important;color:#d9c492}.dp9 .tp99 h2 .ne span{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.dp9 .tp99 h2 .wk{margin:0!important;display:block;width:max-content;line-height:.9;white-space:nowrap}
 /* painéis do Ilhéu: abrem com calma */
 .dn0 button{transition:flex-grow 1.25s cubic-bezier(.4,0,.16,1)!important}.dn0 img{transition:transform 1.6s cubic-bezier(.4,0,.16,1),filter 1.1s!important;will-change:transform}
 
@@ -2330,22 +2330,16 @@ footer .lr1 a{font-weight:400!important;text-decoration:none!important;color:rgb
 function ok9(o){const d=document.getElementById('ok9'),p=d.querySelectorAll('p'),b=d.querySelector('button');d.querySelector('h2').textContent=o.t;p[0].textContent=o.p;d.querySelector('b').textContent=o.e||'';p[1].textContent=o.s||'';b.textContent=o.b;b.onclick=()=>d.close();d.onclick=e=>{if(e.target===d)d.close()};if(!d.open)d.showModal();b.focus()}
 </script>
 <style>
-/* ELITE e o nome do edifício com a mesma largura, como nas placas */
-.lk9{display:grid!important;justify-items:start;align-content:end;gap:calc(var(--lk)*.055)!important;font-size:16px!important;letter-spacing:0!important}
-.lk9.lk9.lk9 .ne{margin:0!important;padding:0!important;display:block!important;position:static!important;width:var(--lk)!important;height:calc(var(--lk)*.425)!important;flex:none!important;overflow:visible!important;font-size:16px!important;letter-spacing:0!important;line-height:0!important}
-.lk9.lk9.lk9 .ne svg{display:block!important;position:static!important;inset:auto!important;translate:none!important;transform:none!important;width:var(--lk)!important;min-width:0!important;max-width:none!important;height:calc(var(--lk)*.425)!important;margin:0!important}
-.lk9.lk9.lk9 .wk{display:block!important;margin:-.32em calc(var(--lk)*var(--l,0)*-1) 0 calc(var(--lk)*var(--o,0))!important;padding:.32em 0 0!important;font-size:calc(var(--lk)*var(--r,.29))!important;letter-spacing:calc(var(--lk)*var(--l,0))!important;line-height:.95!important;white-space:nowrap!important;width:max-content!important;max-width:none!important}
-.lk9.lk9.lk9 .ne span{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.lk9{--lk:clamp(120px,11vw,160px)}
-#ph0.lk9{--lk:clamp(150px,17vw,260px)}#vtx .lk9{--lk:clamp(165px,21vw,320px)}#apt .lk9{--lk:clamp(130px,17vw,250px)}
-.tt9 .lk9{--lk:clamp(140px,min(13vw,20svh),200px)}.cp3 .lk9{--lk:clamp(130px,11.5vw,175px)}.gmf .lk9{--lk:132px}.df7 .lk9{--lk:clamp(130px,10.5vw,155px)}.nm7 .lk9{--lk:clamp(130px,10.5vw,155px)}
+/* ELITE e nome do edifício: tamanhos de sempre, só o alinhamento é acertado */
+.al9{position:relative!important;left:var(--al,0px)}
+.op9 .ix9 .ne svg{vertical-align:-.076em!important}
 </style>
 <script>
-/* mede o nome e guarda a escala que o faz ter a largura do ELITE */
-{const cv=document.createElement('canvas').getContext('2d'),feito=new WeakMap,mede=h=>{const w=h.querySelector('.wk'),n=h.querySelector('.ne svg');if(!w||!n||h.closest('.dp9,.ix9'))return;const cs=getComputedStyle(w),tx=w.textContent.trim().toUpperCase(),k=tx+cs.fontFamily+cs.fontWeight;if(!tx||feito.get(h)==k)return;feito.set(h,k);
-cv.font=`${cs.fontWeight} 200px ${cs.fontFamily}`;const m=cv.measureText(tx),L=m.actualBoundingBoxLeft/200,R=m.actualBoundingBoxRight/200,q=[...tx].length-1,a=L+R;if(!(a>.2))return;
-let r=1/(a+.02*q),l=.02*r;if(r>.40){r=.40;l=(1-a*r)/Math.max(1,q)}h.style.setProperty('--r',r.toFixed(4));h.style.setProperty('--l',l.toFixed(5));h.style.setProperty('--o',(L*r).toFixed(5));h.classList.add('lk9')},todos=()=>document.querySelectorAll('h1 .wk,h2 .wk,h3 .wk').forEach(w=>mede(w.closest('h1,h2,h3')));
-let p=0;const vai=()=>{if(!p)p=requestAnimationFrame(()=>{p=0;todos()})};(document.fonts?.ready||Promise.resolve()).then(()=>{vai();document.fonts?.addEventListener?.('loadingdone',()=>{document.querySelectorAll('.lk9').forEach(h=>feito.delete(h));vai()})});new MutationObserver(vai).observe(document.body,{childList:true,subtree:true,characterData:true})}
+/* encosta a primeira letra do nome ao início do ELITE (a letra traz sempre uma folga de lado) */
+{const cv=document.createElement('canvas').getContext('2d'),ink=(e,dir)=>{const c=getComputedStyle(e),f=parseFloat(c.fontSize),ls=parseFloat(c.letterSpacing)||0,tx=e.textContent.trim();if(!tx||!f)return 0;const up=c.textTransform=='uppercase'?tx.toUpperCase():tx,ch=dir?up.slice(-1):up[0];cv.font=`${c.fontStyle} ${c.fontWeight} 200px ${c.fontFamily}`;const m=cv.measureText(ch);return dir?((m.width-m.actualBoundingBoxRight)/200*f+ls):m.actualBoundingBoxLeft/200*f},
+acerta=e=>{const c=getComputedStyle(e);if(c.display=='none')return;const r=/right|end/.test(c.textAlign),v=(ink(e,r)).toFixed(2)+'px';if(e.style.getPropertyValue('--al')!=v)e.style.setProperty('--al',v);if(!e.classList.contains('al9'))e.classList.add('al9')},
+bl=e=>getComputedStyle(e).display=='block',todos=()=>document.querySelectorAll('h1 .wk,h2 .wk,h3 .wk').forEach(w=>{const h=w.closest('h1,h2,h3'),n=h.querySelector('.ne');if(!n||!h.offsetHeight||!(bl(n)||[...n.children].some(bl)))return;acerta(w);const s=n.querySelector('span');if(s&&getComputedStyle(s).display!='none'&&s.offsetWidth>3)acerta(s)});
+let p=0;const vai=()=>{if(!p)p=setTimeout(()=>{p=0;todos()},60)};(document.fonts?.ready||Promise.resolve()).then(()=>{vai();document.fonts?.addEventListener?.('loadingdone',vai)});addEventListener('resize',vai);new MutationObserver(vai).observe(document.body,{childList:true,subtree:true,characterData:true})}
 </script>
 <script>
 /* conta as visitas, sem cookies e sem identificar ninguém; o endereço vem da folha Definições, linha "acessos" */
