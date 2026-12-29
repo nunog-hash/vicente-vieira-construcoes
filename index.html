@@ -2332,13 +2332,13 @@ function ok9(o){const d=document.getElementById('ok9'),p=d.querySelectorAll('p')
 <style>
 /* ELITE e o nome do edifício com a mesma largura, como nas placas */
 .lk9{display:grid!important;justify-items:start;align-content:end;gap:calc(var(--lk)*.055)!important;font-size:16px!important;letter-spacing:0!important}
-.lk9.lk9.lk9 .ne{margin:0!important;padding:0!important;display:block!important;width:var(--lk)!important;font-size:16px!important;letter-spacing:0!important;line-height:0!important}
-.lk9.lk9.lk9 .ne svg{display:block!important;width:100%!important;height:auto!important;aspect-ratio:640/272;margin:0!important}
+.lk9.lk9.lk9 .ne{margin:0!important;padding:0!important;display:block!important;position:static!important;width:var(--lk)!important;height:calc(var(--lk)*.425)!important;flex:none!important;overflow:visible!important;font-size:16px!important;letter-spacing:0!important;line-height:0!important}
+.lk9.lk9.lk9 .ne svg{display:block!important;position:static!important;inset:auto!important;translate:none!important;transform:none!important;width:var(--lk)!important;min-width:0!important;max-width:none!important;height:calc(var(--lk)*.425)!important;margin:0!important}
 .lk9.lk9.lk9 .wk{display:block!important;margin:-.32em calc(var(--lk)*var(--l,0)*-1) 0 calc(var(--lk)*var(--o,0))!important;padding:.32em 0 0!important;font-size:calc(var(--lk)*var(--r,.29))!important;letter-spacing:calc(var(--lk)*var(--l,0))!important;line-height:.95!important;white-space:nowrap!important;width:max-content!important;max-width:none!important}
 .lk9.lk9.lk9 .ne span{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.lk9{--lk:clamp(200px,20vw,340px)}
-#apt .lk9,#ph0.lk9{--lk:clamp(200px,24vw,400px)}#vtx .lk9{--lk:clamp(220px,25vw,420px)}
-.tt9 .lk9{--lk:clamp(165px,min(15.5vw,24svh),320px)}@media(max-width:820px){.tt9 .lk9{--lk:clamp(190px,50vw,240px)}}.cp3 .lk9{--lk:clamp(170px,18vw,300px)}.gmf .lk9{--lk:clamp(170px,48vw,230px)}.df7 .lk9{--lk:clamp(170px,17vw,280px)}
+.lk9{--lk:clamp(120px,11vw,160px)}
+#ph0.lk9{--lk:clamp(150px,17vw,260px)}#vtx .lk9{--lk:clamp(165px,21vw,320px)}#apt .lk9{--lk:clamp(130px,17vw,250px)}
+.tt9 .lk9{--lk:clamp(140px,min(13vw,20svh),200px)}.cp3 .lk9{--lk:clamp(130px,11.5vw,175px)}.gmf .lk9{--lk:132px}.df7 .lk9{--lk:clamp(130px,10.5vw,155px)}.nm7 .lk9{--lk:clamp(130px,10.5vw,155px)}
 </style>
 <script>
 /* mede o nome e guarda a escala que o faz ter a largura do ELITE */
