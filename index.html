@@ -2341,6 +2341,11 @@ acerta=e=>{const c=getComputedStyle(e);if(c.display=='none')return;const r=/righ
 bl=e=>getComputedStyle(e).display=='block',todos=()=>document.querySelectorAll('h1 .wk,h2 .wk,h3 .wk').forEach(w=>{const h=w.closest('h1,h2,h3'),n=h.querySelector('.ne');if(!n||!h.offsetHeight||!(bl(n)||[...n.children].some(bl)))return;acerta(w);const s=n.querySelector('span');if(s&&getComputedStyle(s).display!='none'&&s.offsetWidth>3)acerta(s)});
 let p=0;const vai=()=>{if(!p)p=setTimeout(()=>{p=0;todos()},60)};(document.fonts?.ready||Promise.resolve()).then(()=>{vai();document.fonts?.addEventListener?.('loadingdone',vai)});addEventListener('resize',vai);new MutationObserver(vai).observe(document.body,{childList:true,subtree:true,characterData:true})}
 </script>
+
+<script>
+/* ligação em inglês: ?l=en */
+if(/[?&]l=en\b/.test(location.search))document.getElementById('lang').click();
+</script>
 <script>
 /* conta as visitas, sem cookies e sem identificar ninguém; o endereço vem da folha Definições, linha "acessos" */
 function acessos9(u){if(self._ac9||!u||location.protocol!='https:'||!/(^|\.)grupovicentevieira\.pt$/.test(location.hostname)||navigator.webdriver||navigator.doNotTrack=='1'||navigator.globalPrivacyControl||/denuncias/.test(location.hash))return;self._ac9=1;
