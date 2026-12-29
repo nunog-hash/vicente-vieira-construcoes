@@ -48,5 +48,5 @@ addEventListener('beforeinstallprompt',x=>{x.preventDefault();p=x;B.hidden=false
 if(ios&&!app)passos();else if(app)feito();
 B.onclick=()=>{if(p)return pede();B.disabled=um=true;diz();setTimeout(()=>{if(p)return;B.disabled=um=false;diz();passos()},2500)};
 /* ecrã completo ao primeiro toque (os navegadores não deixam abrir logo assim); o botão Instalar fica de fora, porque precisa do toque só para ele */
-{const F=document.documentElement,tt=matchMedia('(pointer:coarse)').matches;let ja=app||top!==self;const pede=e=>{if(ja||document.fullscreenElement||!document.fullscreenEnabled||e.target.closest?.('#i,a'))return;ja=!tt;F.requestFullscreen({navigationUI:'hide'}).catch(()=>{ja=false})};for(const e of['pointerup','touchend','click','keydown'])addEventListener(e,pede,{capture:true,passive:true})}}
+{const F=document.documentElement,tt=matchMedia('(pointer:coarse)').matches;let ja=app||top!==self;const pede=e=>{if(ja||document.fullscreenElement||!document.fullscreenEnabled||e.target.closest?.('a')||p&&e.target.closest?.('#i'))return;ja=!tt;F.requestFullscreen({navigationUI:'hide'}).catch(()=>{ja=false})};for(const e of['pointerup','touchend','click','keydown'])addEventListener(e,pede,{capture:true,passive:true})}}
 </script></body></html>
