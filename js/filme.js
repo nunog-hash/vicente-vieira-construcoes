@@ -82,7 +82,7 @@ function Filme(cv, foto, op = {}) {
     RAIL.push({ x: (d.a + d.b) / 2, y0: d.y, l: d.b - d.a - .3, z: z + .14, k: d.l ? d.k : -1 }) }
   TOR.forEach((t, k) => { let i = 0; for (let y = 0; y < 32; y += FH, i++) {
     const v = vao(t, Math.max(y, .01)), w = vao(t, y + FH - .02); if (!v || v[1] - v[0] < 1.6) break; const ord = i + k * 2.2;
-    LJ.push([(v[0] + v[1]) / 2, y, v[1] - v[0] - .6, ord, k, i]); if (!w || w[1] - w[0] < 2.2) { const c = Math.max(...t.map(q => q[1])); jan0(v[0] + .4, v[1] - .4, y, c - y - .35, -.55, k, { casa: 1, ac: .05 }); RAIL.push({ x: (v[0] + v[1]) / 2, y0: y, l: v[1] - v[0] - .8, z: -.2, k }); if (y > 5) continue } if (!w || w[1] - w[0] < 1.4) continue;
+    { const c9 = vao(t, y + .42) || v, l9 = Math.max(v[0] + .3, c9[0] + .3), r9 = Math.min(v[1] - .3, c9[1] - .3); /* a laje pára antes da cobertura inclinada */ LJ.push([(l9 + r9) / 2, y, Math.max(.5, r9 - l9), ord, k, i]); } if (!w || w[1] - w[0] < 2.2) { const c = Math.max(...t.map(q => q[1])); jan0(v[0] + .4, v[1] - .4, y, c - y - .35, -.55, k, { casa: 1, ac: .05 }); RAIL.push({ x: (v[0] + v[1]) / 2, y0: y, l: v[1] - v[0] - .8, z: -.2, k }); if (y > 5) continue } if (!w || w[1] - w[0] < 1.4) continue;
     const a = Math.max(v[0], w[0]) + .5, b = Math.min(v[1], w[1]) - .5, n = 0; if (b - a < .8) continue;
         for (const [bx, dx] of COL[k]) { const q = bx + dx * y, u = bx + dx * (y + FH); if (q < v[0] + .3 || q > v[1] - .3 || u < w[0] + .2 || u > w[1] - .2) continue; for (const z of FIL) if (z != -7.5 || !NUC.some(o => bx >= o.x0 - .1 && bx <= o.x1 + .1)) PI.push([bx + dx * (y + .3 + (FH - .3) / 2), y, z, ord, dx, k, i]) }
     const m = Math.max(1, Math.round((b - a) / 2.7)), lb = (b - a) / m;
