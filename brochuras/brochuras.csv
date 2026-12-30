@@ -1,0 +1,58 @@
+"""não"" tira a página da brochura","Nome do PDF, sem .pdf. Um nome novo faz uma brochura nova. Começado por elite- fica com o aspeto da ELITE","capa, dados, fotografia ou contacto. Na apresentação do Grupo também: texto, duas colunas, lista e imagens. As páginas saem pela ordem das linhas",Título da página,Texto da página. {descricao_pt} e {local} vão buscar o que está na folha Obras,"Um dado por linha: Local: Câmara de Lobos. Entre chavetas, vem da folha Obras: {local}, {estado}, {ano}, {fracoes}, {tipologias}",Nome da imagem do site ou link do Google Drive. Ponha * no fim se for imagem do projeto e não fotografia,"Legenda da fotografia, ou a nota no fim da página de contacto"
+mostrar,brochura,pagina,titulo,texto,dados,imagem,legenda
+sim,elite-estreito-center,capa,Estreito Center,{local},,estreito-l*,
+sim,elite-estreito-center,dados,,{descricao_pt},"Local: {local}¶Estado: {estado}¶Conclusão: {ano}¶Apartamentos: {fracoes}¶T1, T2 e T3¶Piscina na cobertura¶Estacionamento privativo",,
+sim,elite-estreito-center,fotografia,,,,estreito-piscina*,Piscina na cobertura
+sim,elite-estreito-center,fotografia,,,,fb-estreito-noite*,"Entrada, à noite"
+sim,elite-estreito-center,fotografia,,,,fb-fundacoes,"A obra, vista de cima"
+sim,elite-estreito-center,contacto,Quer conhecer melhor?,Ligue-nos ou escreva. Mostramos-lhe as plantas e marcamos uma visita.,Telefone: 291 741 920¶Telemóvel: 965 015 365¶Email: geral@grupovicentevieira.pt¶Site: grupovicentevieira.pt,,"Documento informativo, sem valor contratual. As imagens do projeto são ilustrativas e podem sofrer alterações."
+sim,elite-ilheu,capa,Ilhéu,{local},,il-sol*,
+sim,elite-ilheu,dados,,{descricao_pt},"Local: {local}¶Estado: {estado}¶Conclusão: {ano}¶Apartamentos: {fracoes}¶T1, T2 e T3¶Piscina comum¶Piscina privada em algumas frações¶Varandas e terraços",,
+sim,elite-ilheu,fotografia,,,,il-vista*,Vista sobre o Ilhéu
+sim,elite-ilheu,fotografia,,,,il-blocos*,Os blocos
+sim,elite-ilheu,fotografia,,,,il-terraco*,Terraço com piscina
+sim,elite-ilheu,fotografia,,,,il-varandas*,Varandas
+sim,elite-ilheu,fotografia,,,,il-sala*,Sala
+sim,elite-ilheu,fotografia,,,,il-cozinha*,Cozinha
+sim,elite-ilheu,fotografia,,,,il-jantar*,Zona de refeições
+sim,elite-ilheu,fotografia,,,,il-quarto*,Quarto
+sim,elite-ilheu,contacto,Quer conhecer melhor?,Ligue-nos ou escreva. Mostramos-lhe as plantas e marcamos uma visita.,Telefone: 291 741 920¶Telemóvel: 965 015 365¶Email: geral@grupovicentevieira.pt¶Site: grupovicentevieira.pt,,"Documento informativo, sem valor contratual. As imagens do projeto são ilustrativas e podem sofrer alterações."
+sim,elite-grand-view,capa,Grand View,{local},,gv-piscina*,
+sim,elite-grand-view,dados,,{descricao_pt},"Local: {local}¶Estado: {estado}¶Conclusão prevista: Dezembro de 2027¶Apartamentos: {fracoes}¶Piscina infinita comum, virada a sul¶5 apartamentos com piscina privativa¶Ginásio¶T1, T2 e T3, com cozinha equipada¶2 estacionamentos e arrecadação por fração",,
+sim,elite-grand-view,fotografia,,,,gv-bloco*,Fachada
+sim,elite-grand-view,fotografia,,,,gv-terraco*,Terraço com piscina
+sim,elite-grand-view,fotografia,,,,gv-entrada*,Entrada
+sim,elite-grand-view,fotografia,,,,gv-poente*,Entre o jardim e o mar
+sim,elite-grand-view,fotografia,,,,gv-jardim*,Jardim
+sim,elite-grand-view,fotografia,,,,gv-sala*,Sala
+sim,elite-grand-view,fotografia,,,,gv-cozinha*,Cozinha
+sim,elite-grand-view,fotografia,,,,gv-quarto*,Quarto
+sim,elite-grand-view,fotografia,,,,gv-suite*,Suíte
+sim,elite-grand-view,fotografia,,,,gv-vale*,O conjunto
+sim,elite-grand-view,contacto,Quer conhecer melhor?,Ligue-nos ou escreva. Mostramos-lhe as plantas e marcamos uma visita.,Telefone: 291 741 920¶Telemóvel: 965 015 365¶Email: geral@grupovicentevieira.pt¶Site: grupovicentevieira.pt,,"Documento informativo, sem valor contratual. As imagens do projeto são ilustrativas e podem sofrer alterações."
+sim,elite-ribeiro-real,capa,Ribeiro Real,{local},,ribeiro-l*,
+sim,elite-ribeiro-real,dados,,{descricao_pt},Local: {local}¶Estado: {estado}¶Conclusão: {ano}¶Apartamentos: {fracoes}¶Piscina na cobertura,,
+sim,elite-ribeiro-real,fotografia,,,,fb-ribeiro,Chegada ao edifício
+sim,elite-ribeiro-real,contacto,Quer conhecer melhor?,Ligue-nos ou escreva. Mostramos-lhe as plantas e marcamos uma visita.,Telefone: 291 741 920¶Telemóvel: 965 015 365¶Email: geral@grupovicentevieira.pt¶Site: grupovicentevieira.pt,,"Documento informativo, sem valor contratual. As imagens do projeto são ilustrativas e podem sofrer alterações."
+sim,elite-bay,capa,Bay,{local},,ebay1*,
+sim,elite-bay,dados,,{descricao_pt},Local: {local}¶Estado: {estado}¶Conclusão: {ano}¶Apartamentos: {fracoes}¶Piscina comum¶5 piscinas privadas,,
+sim,elite-bay,fotografia,,,,ebay1*,O edifício
+sim,elite-bay,fotografia,,,,bay*,O edifício na cidade
+sim,elite-bay,fotografia,,,,ebay2*,Terraço
+sim,elite-bay,fotografia,,,,ebay3*,Quarto
+sim,elite-bay,fotografia,,,,ebay4*,Ginásio
+sim,elite-bay,contacto,Quer conhecer melhor?,Ligue-nos ou escreva. Mostramos-lhe as plantas e marcamos uma visita.,Telefone: 291 741 920¶Telemóvel: 965 015 365¶Email: geral@grupovicentevieira.pt¶Site: grupovicentevieira.pt,,"Documento informativo, sem valor contratual. As imagens do projeto são ilustrativas e podem sofrer alterações."
+sim,elite-cabo-view,capa,Cabo View,{local},,cabo-render*,
+sim,elite-cabo-view,dados,,{descricao_pt},"Local: {local}¶Estado: {estado}¶Conclusão: {ano}¶Apartamentos: {fracoes}¶T1, T2 e T3¶Piscina exterior¶Zonas ajardinadas",,
+sim,elite-cabo-view,fotografia,,,,fb-cabo,Obra entregue
+sim,elite-cabo-view,contacto,Quer conhecer melhor?,Ligue-nos ou escreva. Mostramos-lhe as plantas e marcamos uma visita.,Telefone: 291 741 920¶Telemóvel: 965 015 365¶Email: geral@grupovicentevieira.pt¶Site: grupovicentevieira.pt,,"Documento informativo, sem valor contratual. As imagens do projeto são ilustrativas e podem sofrer alterações."
+sim,edificio-carmo,capa,Edifício Carmo,{local},,carmo*,
+sim,edificio-carmo,dados,,"42 casas a custos controlados no centro de Câmara de Lobos, com estacionamento, zonas comuns e jardins. A casa que já existia no lote foi recuperada e deu lugar a mais duas habitações.","Local: Câmara de Lobos¶Casas: 42¶Tipologias: 13 T1, 17 T2 e 12 T3¶Lote: 2380 m²¶Regime: Custos controlados, PRR¶Cliente: Investimentos Habitacionais da Madeira¶Conclusão: Dezembro de 2024",,
+sim,edificio-carmo,contacto,Quer conhecer melhor?,Ligue-nos ou escreva. Mostramos-lhe as plantas e marcamos uma visita.,Telefone: 291 741 920¶Telemóvel: 965 015 365¶Email: geral@grupovicentevieira.pt¶Site: grupovicentevieira.pt,,"Documento informativo, sem valor contratual. As imagens do projeto são ilustrativas e podem sofrer alterações."
+sim,vicente-vieira-apresentacao,capa,Trinta anos¶a construir¶a Madeira,,,camara,
+sim,vicente-vieira-apresentacao,texto,Uma empresa de confiança para o seu projeto,"A Vicente Vieira Construções é uma empresa de construção civil e obras públicas, com sede no Funchal. Foi fundada em 1999 por José Vicente Gonçalves Vieira, tem o alvará 42748 e trabalha no mercado regional há mais de 25 anos.¶Dispõe de meios próprios de construção e transporte, equipas especializadas e capacidade para projetos de grande complexidade técnica.",1999: Ano de fundação¶+650: Projetos completos¶160: Trabalhadores¶+50: Parceiros e fornecedores,,
+sim,vicente-vieira-apresentacao,duas colunas,Visão | Missão,"Queremos ser reconhecidos pela inovação e melhoria contínua da qualidade que dedicamos à construção e execução dos nossos serviços, procurando atingir níveis elevados de satisfação do cliente.¶---¶**Qualidade.** Padrões exigentes em todas as obras, do início à entrega.¶**Qualificação.** Mão de obra qualificada e os meios técnicos certos para cada trabalho.¶**Segurança.** A primeira prioridade, em cada dia de trabalho.",,,
+sim,vicente-vieira-apresentacao,lista,Valores,,"Solidez: Décadas de experiência deram uma incrível solidez ao nosso trabalho.¶Integridade: Operamos com um compromisso inabalável de honestidade e integridade.¶Flexibilidade: Dedicação ao sucesso dos nossos clientes e colaboradores.¶Dedicação: Para promover uma experiência positiva e contínua, com excelência e inovação.¶Excelência: Estamos empenhados em fornecer trabalhos da mais alta qualidade.¶Inovação: Buscamos constantemente a inovação para satisfazer as expectativas dos nossos clientes.¶Respeito e transparência: Os clientes são os primeiros em tudo o que fazemos.¶Competência: Acreditamos no trabalho de equipa. A colaboração é fulcral nos nossos trabalhos.",,
+sim,vicente-vieira-apresentacao,imagens,Serviços,,sv-hoteis | Hotéis¶sv-habitacao | Habitação¶sv-infra | Infraestruturas¶sv-projeto | Arquitetura e engenharia¶sv-reparacao | Reparação e manutenção¶sv-reabilita | Reabilitação e património construído,,
+sim,vicente-vieira-apresentacao,imagens,Alguns projetos,,"ebay1 | Elite Bay | Câmara de Lobos, 2026¶baia | Hotel Baía Azul | Funchal, 2016¶ajuda-m | Moradia Ajuda | Funchal¶atalaia | Pizzaria Atalaia | Caniço, 2023¶quintasaraiva | Quinta da Saraiva | Câmara de Lobos¶eira | Eira do Serrado Hotel & SPA | Eira do Serrado¶amparo | Amparo Residence | Funchal¶barreiros | Edifício de Comércio e Serviços | Barreiros, Funchal¶estreito-l | Elite Estreito Center | Estreito de Câmara de Lobos, previsto para 2027",,
+sim,vicente-vieira-apresentacao,contacto,Vamos falar da sua obra,"Edf. Monumental Palace II, Bl. E, 125¶9000-749 Funchal, Madeira¶Segunda a sexta, das 9:00 às 18:00",291 741 920¶geral@grupovicentevieira.pt¶grupovicentevieira.pt,,
