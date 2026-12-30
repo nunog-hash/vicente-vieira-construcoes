@@ -1,0 +1,26 @@
+# De meia em meia hora vê se a folha "Brochuras" mudou. Se mudou, refaz os PDF e põe-nos no site.
+name: Brochuras
+on:
+  schedule: [{cron: '11,41 * * * *'}]
+  workflow_dispatch:
+  push: {paths: ['brochuras/faz.py', '.github/workflows/brochuras.yml']}
+permissions: {contents: write, pages: write}
+concurrency: {group: brochuras}
+jobs:
+  brochuras:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - id: ver
+        run: python3 brochuras/faz.py --ver >> "$GITHUB_OUTPUT"
+      - if: steps.ver.outputs.mudou == 'sim'
+        run: |
+          pip install -q playwright
+          python3 -m playwright install --with-deps chromium
+          python3 brochuras/faz.py
+          git config user.name "Brochuras"; git config user.email "brochuras@users.noreply.github.com"
+          git add docs brochuras/estado.json
+          if ! git diff --cached --quiet; then git commit -qm "Brochuras atualizadas pela folha"; git pull -q --rebase; git push -q; gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"; fi
+          if [ -f /tmp/erros.txt ]; then cat /tmp/erros.txt; exit 1; fi
+        env: {GH_TOKEN: '${{ github.token }}'}
