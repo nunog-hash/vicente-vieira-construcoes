@@ -72,3 +72,5 @@ figure img{translate:0 var(--y,0);scale:1.14;transition:scale 1.1s cubic-bezier(
 .ola{margin-top:24px;font-weight:700}.ab:not([hidden]){animation:ab .8s cubic-bezier(.16,.84,.2,1) both}@keyframes ab{from{opacity:0;transform:translateY(20px)}}[hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){.po[open],.po[open]::backdrop,.ab:not([hidden]){animation:none}}
 @media(max-width:860px){.b{text-align:center}.b[data-cod],.he .b[href="#e"]{padding-inline:14px}}
+/* logótipos de Quem faz em movimento */
+.qm .lgq{position:relative}.mv .qm .lgq{clip-path:none}.qm .lgq.esp{opacity:0}.lgq .sel{position:absolute;display:block}
