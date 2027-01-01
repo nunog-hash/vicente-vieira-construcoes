@@ -2,7 +2,7 @@
 # Corre sozinho no GitHub (.github/workflows/brochuras.yml) e só refaz as brochuras que mudaram.
 import csv,hashlib,html,io,json,os,re,sys,urllib.request
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/';AQ=R+'brochuras/'
-FOLHA='1rKKgIaX8XexS8snC4VpO3yv47m0sBGmBXOEbw6WeOzA';GID={'brochuras':'905510001','obras':'705585247'};VERSAO='1'
+FOLHA='1rKKgIaX8XexS8snC4VpO3yv47m0sBGmBXOEbw6WeOzA';GID={'brochuras':'905510001','obras':'705585247','numeros':'2017708847'};VERSAO='1'
 def folha(n):
     p=os.environ.get('CSV_'+n.upper())
     t=open(p,encoding='utf-8').read() if p else urllib.request.urlopen(f'https://docs.google.com/spreadsheets/d/{FOLHA}/export?format=csv&gid={GID[n]}',timeout=60).read().decode('utf-8')
@@ -83,9 +83,17 @@ def grupo(nome,P,o):
         elif k.startswith('contacto'): pg.append(f'<section class="c az"><div class="a"><h2>{e(t)}</h2><p style="font-size:6mm">{"<br>".join(f"<span{mn(q)}>{e(q)}</span>" for q in D)}</p><p>{"<br>".join(e(q) for q in linhas(x))}</p></div><div style="width:110mm;fill:#fff;justify-self:end">{LV}</div>{FIM}</section>')
         else: raise SystemExit(f'Página desconhecida em {nome}: "{p["pagina"]}"')
     return tit,f'''@font-face{{font-family:U;font-weight:100 900;src:url(file://{S}fonts/urbanist-latin-wght-normal.woff2)}}@page{{size:297mm 210mm;margin:0}}*{{box-sizing:border-box;margin:0}}body{{font-family:Gilroy,U;color:#0c1330;text-transform:uppercase;-webkit-print-color-adjust:exact}}section{{width:297mm;height:210mm;position:relative;overflow:hidden;background:#fff;page-break-after:always}}section:last-child{{page-break-after:auto}}h1{{position:absolute;left:18mm;bottom:20mm;color:#fff;font-size:25mm;line-height:.95;font-weight:800;letter-spacing:-.02em}}h2{{font-size:13mm;line-height:1.02;font-weight:800;letter-spacing:-.02em;color:{A}}}.az{{background:{A};color:#fff}}.az h2{{color:#fff}}.c{{padding:20mm 18mm;display:grid;grid-template-columns:1.1fr 1fr;gap:20mm;align-items:center}}.a p{{margin-top:7mm;font-size:4.9mm;line-height:1.55;font-weight:500}}.n{{display:grid;grid-template-columns:1fr 1fr;gap:12mm 8mm;font-size:4mm;font-weight:600}}.n b{{display:block;font-size:20mm;line-height:1;color:{A};letter-spacing:-.03em}}.p{{padding:16mm 18mm}}.g4{{display:grid;grid-template-columns:repeat(4,1fr);gap:16mm 9mm;margin-top:18mm}}.g4 h3,.g3 h3{{font-size:5.4mm;font-weight:800;color:{A};line-height:1.15}}.g4 p{{margin-top:3mm;font-size:4.2mm;line-height:1.5;font-weight:500}}.g3{{display:grid;grid-template-columns:repeat(3,1fr);gap:8mm 7mm;margin-top:10mm}}.g3 img{{width:100%;height:52mm;object-fit:cover;display:block;margin-bottom:3mm}}.o{{gap:4.5mm 7mm;margin-top:7mm}}.o img{{height:35mm;margin-bottom:2mm}}.o h3{{font-size:4.1mm}}.o p{{font-size:3.4mm;font-weight:500}}.mn{{text-transform:none}}'''+CF%18,''.join(pg)
+def numeros(): # {projetos}, {trabalhadores}, {parceiros} e {fundacao} vêm da folha Números
+    N={}
+    for l in folha('numeros'):
+        for a,b in(('projet','projetos'),('trabalh','trabalhadores'),('parceir','parceiros'),('funda','fundacao')):
+            if a in l.get('pt','').lower(): N[b]=l.get('valor','')
+    return N
 def tudo():
+    N=numeros()
     ob={os.path.basename(o.get('brochura','')).replace('.pdf',''):o for o in folha('obras') if o.get('brochura')};B={}
     for l in folha('brochuras'):
+        l={k:re.sub(r'\{(projetos|trabalhadores|parceiros|fundacao)\}',lambda m:N.get(m[1],''),v) for k,v in l.items()}
         n=re.sub(r'[^a-z0-9-]','',l.get('brochura','').lower())
         if n and not re.match('n',l.get('mostrar','').lower()): B.setdefault(n,[]).append(l)
     return {n:(P,ob.get(n,{})) for n,P in B.items()}

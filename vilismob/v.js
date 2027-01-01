@@ -1,4 +1,4 @@
-window.VOK=1;const VL9=[];window.vilF=j=>VL9.forEach(f=>f[0](j));window.vilT=j=>VL9.forEach(f=>f[1](j));
+window.VOK=1;const VL9=[];window.vilF=j=>VL9.forEach(f=>f[0](j));window.vilT=j=>VL9.forEach(f=>f[1](j));window.vilN=j=>VL9.forEach(f=>f[2](j));
 // D: raiz do conteúdo; R: elemento com a classe mv; dentro: 1 quando está incluído na página da Vilismob
 window.VILI=(D,I,R,dentro)=>{const q=(s,r=D)=>[...r.querySelectorAll(s)],K=s=>String(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'');
 // na pré-visualização, as pastas precisam do nome do ficheiro
@@ -11,7 +11,9 @@ p('est',I.est[e]);p('fr',/^\d+$/.test(r[c('fracoes')])?r[c('fracoes')]:'');const
 if(a&&y&&!a.textContent.includes(y))a.textContent=y;const t=b.querySelector('[data-t=co]');if(t&&I.est[e])t.textContent=I.co[e=='concluido'?0:1]})}catch(x){}};
 // os textos vêm da folha Páginas Vilismob, na língua da página. Célula vazia: fica o texto que já cá está
 const vT=j=>{try{const l=j.table.rows.map(r=>r.c.map(x=>x?String(x.f??x.v??'').trim():'')),h=l.findIndex(r=>r.includes('chave'));if(h<0)return;const k=l[h].indexOf('chave'),c=l[h].indexOf(I.l),m={};if(c<0)return;for(const r of l.slice(h+1))if(r[k]&&r[c])m[r[k]]=r[c];q('[data-k]').forEach(e=>{const v=m[e.dataset.k];if(v&&v!=e.textContent){e.textContent=v;if(e._s)parte(e)}})}catch(x){}};
-VL9.push([vF,vT]);for(const[f,n]of[['vilF','Obras'],['vilT','Páginas Vilismob']]){const s=document.createElement('script');s.src=`https://docs.google.com/spreadsheets/d/${I.folha}/gviz/tq?tqx=responseHandler:${f}&headers=0&sheet=${encodeURIComponent(n)}`;document.head.append(s)}
+// os números da empresa vêm da folha Números
+const vN=j=>{try{const l=j.table.rows.map(r=>r.c.map(x=>x?String(x.f??x.v??''):''));q('.nu>div').forEach(d=>{const w=K(d.querySelector('[data-k]')?.dataset.k||'').slice(0,6),n=l.find(r=>w.length>5&&K(r[1]||'').startsWith(w)||w=='anodef'&&/funda/.test(K(r[1]||'')));if(n&&/\d/.test(n[0]))d.querySelector('b').textContent=n[0]})}catch(x){}};
+VL9.push([vF,vT,vN]);for(const[f,n]of[['vilF','Obras'],['vilT','Páginas Vilismob'],['vilN','Números']]){const s=document.createElement('script');s.src=`https://docs.google.com/spreadsheets/d/${I.folha}/gviz/tq?tqx=responseHandler:${f}&headers=0&sheet=${encodeURIComponent(n)}`;document.head.append(s)}
 // movimento: letras que sobem, imagens que abrem na diagonal, números que contam, linhas que se desenham
 function parte(e){const t=e.textContent;e._s=1;e.setAttribute('aria-label',t);let i=0;e.innerHTML='';t.split(/(\s+)/).forEach(p=>{if(!p.trim()){e.append(p);return}const w=document.createElement('span');w.className='pl';w.setAttribute('aria-hidden','true');for(const l of p){const m=document.createElement('span'),k=document.createElement('i');m.className='pm';k.textContent=l;k.style.setProperty('--i',i++);m.append(k);w.append(m)}e.append(w)})}
 if(R.classList.contains('mv')){const he=D.querySelector('.he');q('h1,h2').forEach(parte);q('.ls.me article:nth-child(even) :is(figure,.tx),.ls:not(.me) article:nth-child(odd):not(:first-child) :is(figure,.tx)').forEach(e=>e.style.setProperty('--d','130ms'));q('.nu,.g3,.fo form').forEach(g=>[...g.children].forEach((e,i)=>e.style.setProperty('--d',i*(g.tagName=='FORM'?60:130)+'ms')));q('dl').forEach(d=>[...d.children].forEach((e,i)=>e.style.setProperty('--i',i)));
